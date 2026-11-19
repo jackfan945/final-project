@@ -1,0 +1,38 @@
+# Local Python environments and generated caches
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local agent configuration and credentials
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+!.env.example
+
+# Raw data, download snapshots, and reproducible intermediate tables
+# Share the original ZIP snapshots separately with teammates.
+/data/history/
+/data/latest/
+/data/merged/
+/data/cleaned/
+/data/prepared/
+/data/snapshots/
+/data/models/**/prepared/
+
+# Serialized estimators from the older four-model pipeline
+# Keep JSON models, model configs, prediction CSVs, and audits tracked.
+*.joblib
+*.pkl
+*.pickle
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

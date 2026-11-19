@@ -1,0 +1,73 @@
+{
+  "rows": 1617,
+  "counts": {
+    "train": 1216,
+    "validation": 242,
+    "test": 159,
+    "predict": 0
+  },
+  "global_alignment": [
+    {
+      "source": "^VIX",
+      "mode": "conservative_next_morning",
+      "missing_level": 9
+    },
+    {
+      "source": "^IXIC",
+      "mode": "conservative_next_morning",
+      "missing_level": 9
+    },
+    {
+      "source": "^GSPC",
+      "mode": "conservative_next_morning",
+      "missing_level": 9
+    },
+    {
+      "source": "^TWII",
+      "mode": "same_day_evening",
+      "missing_level": 9
+    },
+    {
+      "source": "^KS11",
+      "mode": "same_day_evening",
+      "missing_level": 9
+    },
+    {
+      "source": "TX_OI",
+      "mode": "same_day_evening",
+      "missing_level": 9
+    }
+  ],
+  "config": {
+    "cutoff": "08:30",
+    "max_age_days": 10,
+    "closed_dates": [
+      "2026-10-23"
+    ],
+    "global_modes": {
+      "^VIX": "conservative_next_morning",
+      "^IXIC": "conservative_next_morning",
+      "^GSPC": "conservative_next_morning",
+      "^TWII": "same_day_evening",
+      "^KS11": "same_day_evening",
+      "TX_OI": "same_day_evening"
+    }
+  },
+  "calendar_source": "observed OHLC-valid market dates; not official calendar",
+  "stock_pool": [
+    "1101"
+  ],
+  "feature_count": 69,
+  "split_boundaries": [
+    "2024-12-31",
+    "2025-12-31",
+    "2026-09-30"
+  ],
+  "inputs_sha256": {
+    "deliverables/data_cleaning_bundle/sample_output/stocks_clean.csv": "93b51652c47666ab04e15faeddffcbe8dfa1638d505d3c942891807fc544a6ab",
+    "deliverables/data_cleaning_bundle/sample_output/global_clean.csv": "e9f63b9ce8baf0b92c8cac463d5b58777b09634f9c1fd41aac41f1edf1bd4502"
+  },
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "limitation": "Availability timestamps are assumptions; vendor date mapping and historical revisions unverified."
+}

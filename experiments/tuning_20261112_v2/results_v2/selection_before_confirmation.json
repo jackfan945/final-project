@@ -1,0 +1,18 @@
+{
+  "selected": {
+    "id": "split_shrink100",
+    "kind": "split",
+    "ridge": 0.1,
+    "market_ridge": 1.0,
+    "market_scale": 1.0
+  },
+  "development_scores": {
+    "legacy_ridge15": 0.0007644652666031319,
+    "clean_ridge15": 0.0007689631855663036,
+    "clean_ridge15_l2_0p1": 0.0006136887370247235,
+    "clean_ridge20_l2_0p1": 0.0006795591576937938,
+    "split_shrink25": 0.0007743473565068911,
+    "split_shrink50": 0.0009126386950817619,
+    "split_shrink100": 0.0010643886132983447
+  }
+}

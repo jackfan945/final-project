@@ -1,0 +1,1 @@
+Draft first pass only. Do not use for model selection: same-day label validity filtered the prediction pool before ranking. Corrected results are in ../results_v2/. These draft files are preserved for the change record.

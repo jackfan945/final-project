@@ -1,0 +1,11 @@
+{
+  "identical_model_pairs": 31,
+  "identical_expected_return_pairs": 5650,
+  "all_train_dates_before_targets": true,
+  "previous_files_unchanged": 18,
+  "next_up_counts": {
+    "bounded": 22,
+    "unbounded": 22
+  },
+  "template_shapes_valid": true
+}

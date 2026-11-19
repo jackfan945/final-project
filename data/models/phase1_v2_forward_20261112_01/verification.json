@@ -1,0 +1,7 @@
+{
+  "template_exact": true,
+  "binary_cells": 4200,
+  "no_phase1_or_later_training_targets": true,
+  "training_last_date": "2026-05-29",
+  "daily_submission_sha256": "796db49f34b8e47ccf54a4f471aab3fbd08026abc253e41614fcfebe5346ec76"
+}

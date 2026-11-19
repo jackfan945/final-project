@@ -1,0 +1,30 @@
+{
+  "version": "original daily_v2 split_shrink100 bounded 10-40",
+  "training": "fresh refit for every day, with inputs truncated at previous completed date",
+  "days": 17,
+  "cells": 850,
+  "mean_score": 0.0028936576071112957,
+  "total_score": 0.049192179320892024,
+  "positive_days": 11,
+  "nov13_submission_matches_original": false,
+  "nov13_mismatch_stock_ids": [
+    "3711",
+    "2383",
+    "2301"
+  ],
+  "nov13_model_coefficient_max_difference": 0.00012795599320956891,
+  "omitted_weekdays": [
+    {
+      "date": "2026-10-23",
+      "valid_answers": 0,
+      "inherited_closure": true
+    },
+    {
+      "date": "2026-10-26",
+      "valid_answers": 0,
+      "inherited_closure": false
+    }
+  ],
+  "original_files_unchanged": true,
+  "limits": "Current data vintage, not historical release snapshots. Fixed model settings were selected in prior research; this is a retrospective simulation, not original leaderboard submissions."
+}

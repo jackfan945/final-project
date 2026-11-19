@@ -1,0 +1,68 @@
+{
+  "model": "v3 split_shrink100 bounded 10-40",
+  "requested_range": [
+    "2026-10-20",
+    "2026-11-13"
+  ],
+  "days": 17,
+  "cells": 850,
+  "mean_score": 0.003250891958519303,
+  "total_score": 0.055265163294828154,
+  "positive_days": 12,
+  "excluded_calendar_dates": [
+    {
+      "date": "2026-10-23",
+      "weekday": 4,
+      "valid_stock_answers": 0,
+      "reason": "inherited closure exception"
+    },
+    {
+      "date": "2026-10-24",
+      "weekday": 5,
+      "valid_stock_answers": 0,
+      "reason": "weekend"
+    },
+    {
+      "date": "2026-10-25",
+      "weekday": 6,
+      "valid_stock_answers": 0,
+      "reason": "weekend"
+    },
+    {
+      "date": "2026-10-26",
+      "weekday": 0,
+      "valid_stock_answers": 0,
+      "reason": "no usable answers in current files"
+    },
+    {
+      "date": "2026-10-31",
+      "weekday": 5,
+      "valid_stock_answers": 0,
+      "reason": "weekend"
+    },
+    {
+      "date": "2026-11-01",
+      "weekday": 6,
+      "valid_stock_answers": 0,
+      "reason": "weekend"
+    },
+    {
+      "date": "2026-11-07",
+      "weekday": 5,
+      "valid_stock_answers": 0,
+      "reason": "weekend"
+    },
+    {
+      "date": "2026-11-08",
+      "weekday": 6,
+      "valid_stock_answers": 0,
+      "reason": "weekend"
+    }
+  ],
+  "source_hashes_verified": 101,
+  "first_day_fresh_fit_coefficient_max_difference": 0.0,
+  "verification": "All daily fit rows and feature source dates are before targets. Each prediction recreates the current live runner target-row universe, including only the 50 requested stocks on the unseen target date.",
+  "cached_score_mean": 0.0030242263843295956,
+  "days_different_from_cached": 12,
+  "limits": "Current source vintage is not a historical release snapshot. Config and some historical periods were previously inspected. These are local simulated scores, not original uploaded website scores."
+}

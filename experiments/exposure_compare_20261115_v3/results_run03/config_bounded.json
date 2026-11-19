@@ -1,0 +1,8 @@
+{
+  "id": "split_shrink100",
+  "kind": "split",
+  "ridge": 0.1,
+  "market_ridge": 1.0,
+  "market_scale": 1.0,
+  "decision_rule": "bounded"
+}

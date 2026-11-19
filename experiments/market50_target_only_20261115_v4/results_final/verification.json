@@ -1,0 +1,12 @@
+{
+  "paired_daily_models": 17,
+  "independent_scored_cells_per_variant": 850,
+  "individual_models_equal": true,
+  "market_feature_preprocessing_equal": true,
+  "all_training_and_feature_source_dates_before_target": true,
+  "baseline_score_max_error_vs_previous_strict_v3": 0.0,
+  "latest_baseline_coefficient_max_error_vs_existing_live_v3": 1.0842021724855044e-19,
+  "preserved_existing_files": 30,
+  "sources_unchanged": true,
+  "unit_tests_passed": 5
+}

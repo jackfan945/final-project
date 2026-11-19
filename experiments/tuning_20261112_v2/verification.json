@@ -1,0 +1,10 @@
+{
+  "previous_files_verified_unchanged": 27,
+  "changed_previous_files": [],
+  "candidate_template_exact": true,
+  "candidate_binary_cells": 50,
+  "candidate_up_count": 33,
+  "candidate_training_rows": 165842,
+  "source_dates_at_or_before_as_of": true,
+  "focused_tests_passed": 4
+}

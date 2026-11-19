@@ -1,0 +1,10 @@
+{
+  "daily_fresh_fits": 17,
+  "scored_cells": 850,
+  "independent_aggregation_matches": true,
+  "original_files_unchanged": true,
+  "all_cutoffs_before_targets": true,
+  "nov13_original_training_rows": 165942,
+  "nov13_current_training_rows": 165642,
+  "nov13_submission_match": false
+}

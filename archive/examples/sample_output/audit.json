@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-08-31",
+  "pandas_version": "2.2.3",
+  "numpy_version": "2.3.5",
+  "signed_minus_one_policy": "review",
+  "closures": {
+    "2026-10-23": "User confirmed typhoon closure; not independently verified"
+  },
+  "files": [
+    {
+      "file": "1101.csv",
+      "kind": "stock",
+      "sha256": "1f4c222be3028ee4d3df10f416d340867ac0d36fd54b667415ed0551d4fb4ede",
+      "input_rows": 1617,
+      "clean_rows": 1617,
+      "quarantined_rows": 0,
+      "exact_duplicates_removed": 0,
+      "start": "2020-01-02 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "extra_columns": [],
+      "raw_minus_one": {
+        "etl:adj_open": 0,
+        "etl:adj_high": 0,
+        "etl:adj_low": 0,
+        "etl:adj_close": 0,
+        "price:成交筆數": 0,
+        "price:成交金額": 0,
+        "price:成交股數": 0,
+        "foreign_investors_shareholding:全體外資及陸資持股比率": 0,
+        "institutional_investors_trading_summary:外陸資買賣超股數(不含外資自營商)": 0,
+        "institutional_investors_trading_summary:投信買賣超股數": 0,
+        "institutional_investors_trading_summary:自營商買賣超股數(自行買賣)": 0,
+        "institutional_investors_trading_summary:自營商買賣超股數(避險)": 0,
+        "RSI": 0,
+        "SMA": 0,
+        "MACD": 0,
+        "ATR": 0,
+        "BBANDS_upper": 0,
+        "BBANDS_mid": 0,
+        "BBANDS_lower": 0,
+        "y": 0
+      },
+      "clean_missing": {
+        "etl:adj_open": 0,
+        "etl:adj_high": 0,
+        "etl:adj_low": 0,
+        "etl:adj_close": 0,
+        "price:成交筆數": 0,
+        "price:成交金額": 0,
+        "price:成交股數": 0,
+        "foreign_investors_shareholding:全體外資及陸資持股比率": 0,
+        "institutional_investors_trading_summary:外陸資買賣超股數(不含外資自營商)": 0,
+        "institutional_investors_trading_summary:投信買賣超股數": 0,
+        "institutional_investors_trading_summary:自營商買賣超股數(自行買賣)": 0,
+        "institutional_investors_trading_summary:自營商買賣超股數(避險)": 0,
+        "RSI": 0,
+        "SMA": 0,
+        "MACD": 0,
+        "ATR": 0,
+        "BBANDS_upper": 0,
+        "BBANDS_mid": 0,
+        "BBANDS_lower": 0,
+        "y": 0
+      }
+    },
+    {
+      "file": "global_data(1).csv",
+      "kind": "global",
+      "sha256": "15343671c82ab8f0cc5905fe5e0778478d6e627e55089e5b9dc9a65ff1bb1e40",
+      "input_rows": 1506,
+      "clean_rows": 1506,
+      "quarantined_rows": 0,
+      "exact_duplicates_removed": 0,
+      "start": "2020-01-03 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "extra_columns": [],
+      "raw_minus_one": {
+        "^VIX": 0,
+        "^IXIC": 0,
+        "^GSPC": 0,
+        "^TWII": 0,
+        "^KS11": 0,
+        "TX_OI": 0
+      },
+      "clean_missing": {
+        "^VIX": 0,
+        "^IXIC": 0,
+        "^GSPC": 0,
+        "^TWII": 0,
+        "^KS11": 0,
+        "TX_OI": 0
+      }
+    }
+  ],
+  "stock_rows": 1617,
+  "valid_targets": 1617,
+  "label_mismatches": 0,
+  "global_rows": 1506,
+  "stock_dates_without_global": 112,
+  "global_dates_without_stock": 1,
+  "issue_count": 0,
+  "note": "Valid targets are NOT model-ready features. No shifts, imputation or calendar inference performed."
+}

@@ -1,0 +1,6 @@
+{
+  "logistic": {"C": 1.0, "solver": "lbfgs", "max_iter": 1000},
+  "random_forest": {"n_estimators": 300, "max_depth": 12, "min_samples_leaf": 50, "max_features": "sqrt"},
+  "lightgbm": {"n_estimators": 2000, "num_leaves": 15, "min_child_samples": 100, "learning_rate": 0.05, "reg_lambda": 1.0, "patience": 100},
+  "mlp": {"hidden_layer_sizes": [64, 32], "activation": "relu", "alpha": 0.0001, "learning_rate_init": 0.001, "batch_size": 256, "epochs": 100, "patience": 10}
+}

@@ -1,0 +1,6 @@
+{
+  "experiments/tuning_20261112_v2/daily_v2.py": "cf727185762297c68da160131dbcb38e7f2e4d4e23e2444c6ac47759dc0a4488",
+  "experiments/tuning_20261112_v2/legacy_snapshot.py": "6c687240829f229f6e58947e9bba58ccbf34c621b74dfb54e05c636eeb82a949",
+  "data/models/daily_v2_20261113_01/model.json": "51ed317974310775b4215111a4f35ae0517f3ed5697c23cb7010d951760c5cf5",
+  "data/models/daily_v2_20261113_01/submission.csv": "796db49f34b8e47ccf54a4f471aab3fbd08026abc253e41614fcfebe5346ec76"
+}

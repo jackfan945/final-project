@@ -1,0 +1,1 @@
+Interrupted draft only: official market labels were restricted to rows eligible for the individual fit. The final definition includes all valid official return labels regardless of individual feature availability. Final run is in ../results_final/. Do not use draft for conclusions.
