@@ -1,0 +1,50 @@
+[
+  {
+    "column": "^IXIC",
+    "start": "2020-01-01",
+    "end": "2026-11-19",
+    "rows": 1563,
+    "previous_day_matches": 1447,
+    "same_date_matches": 0
+  },
+  {
+    "column": "^IXIC",
+    "start": "2020-01-01",
+    "end": "2025-12-31",
+    "rows": 1355,
+    "previous_day_matches": 1251,
+    "same_date_matches": 0
+  },
+  {
+    "column": "^IXIC",
+    "start": "2026-09-01",
+    "end": "2026-11-19",
+    "rows": 57,
+    "previous_day_matches": 55,
+    "same_date_matches": 0
+  },
+  {
+    "column": "^VIX",
+    "start": "2020-01-01",
+    "end": "2026-11-19",
+    "rows": 1563,
+    "previous_day_matches": 1420,
+    "same_date_matches": 16
+  },
+  {
+    "column": "^VIX",
+    "start": "2020-01-01",
+    "end": "2025-12-31",
+    "rows": 1355,
+    "previous_day_matches": 1250,
+    "same_date_matches": 15
+  },
+  {
+    "column": "^VIX",
+    "start": "2026-09-01",
+    "end": "2026-11-19",
+    "rows": 57,
+    "previous_day_matches": 34,
+    "same_date_matches": 0
+  }
+]

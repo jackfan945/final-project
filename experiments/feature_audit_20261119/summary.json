@@ -1,0 +1,16 @@
+{
+  "blocked_newer_rows": {
+    "^VIX": 1,
+    "^IXIC": 1,
+    "^GSPC": 1,
+    "^TWII": 0,
+    "^KS11": 1,
+    "TX_OI": 0
+  },
+  "source_age_counts": {
+    "1": 102,
+    "5": 6,
+    "3": 18
+  },
+  "scope": "Missingness covers generated official-stock feature rows, including rows not eligible for label scoring; raw rows excluded by usable_prices are not counted."
+}

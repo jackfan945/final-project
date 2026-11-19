@@ -1,0 +1,1979 @@
+[
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-01-30",
+    "value": "9388.9404296875",
+    "possible_earlier_matches": [
+      "2020-01-17"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-03-02",
+    "value": "8566.48046875",
+    "possible_earlier_matches": [
+      "2020-02-27"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-04-06",
+    "value": "7360.580078125",
+    "possible_earlier_matches": [
+      "2020-04-01"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-04-16",
+    "value": "8515.740234375",
+    "possible_earlier_matches": [
+      "2020-04-14"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-05-04",
+    "value": "8914.7099609375",
+    "possible_earlier_matches": [
+      "2020-04-29"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-05-06",
+    "value": "8710.7099609375",
+    "possible_earlier_matches": [
+      "2020-05-04"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-06-29",
+    "value": "9909.169921875",
+    "possible_earlier_matches": [
+      "2020-06-24"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-08-18",
+    "value": "11019.2998046875",
+    "possible_earlier_matches": [
+      "2020-08-14"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-09-22",
+    "value": "10778.7998046875",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-09-23",
+    "value": "10963.6396484375",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-09-24",
+    "value": "10632.990234375",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-09-25",
+    "value": "10672.26953125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-09-28",
+    "value": "10913.5595703125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-09-29",
+    "value": "11117.5302734375",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-05",
+    "value": "11085.25",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-06",
+    "value": "11332.490234375",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-07",
+    "value": "11154.599609375",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-08",
+    "value": "11364.599609375",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-12",
+    "value": "11420.98046875",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-13",
+    "value": "11876.259765625",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-14",
+    "value": "11863.900390625",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-15",
+    "value": "11768.73046875",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-16",
+    "value": "11713.8701171875",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-19",
+    "value": "11671.5595703125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-10-20",
+    "value": "11478.8798828125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-11-24",
+    "value": "11880.6298828125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2020-11-25",
+    "value": "12036.7900390625",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-01-04",
+    "value": "12870.0",
+    "possible_earlier_matches": [
+      "2020-12-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-02-17",
+    "value": "13856.2998046875",
+    "possible_earlier_matches": [
+      "2021-02-05"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-03-02",
+    "value": "13192.349609375",
+    "possible_earlier_matches": [
+      "2021-02-26"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-04-07",
+    "value": "13480.1103515625",
+    "possible_earlier_matches": [
+      "2021-04-01"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-05-03",
+    "value": "14082.5498046875",
+    "possible_earlier_matches": [
+      "2021-04-29"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-05-06",
+    "value": "13633.5",
+    "possible_earlier_matches": [
+      "2021-05-04"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-05-20",
+    "value": "13303.6396484375",
+    "possible_earlier_matches": [
+      "2021-05-18"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-06-15",
+    "value": "14069.419921875",
+    "possible_earlier_matches": [
+      "2021-06-11"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-08-17",
+    "value": "14822.900390625",
+    "possible_earlier_matches": [
+      "2021-08-13"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-09-23",
+    "value": "15043.9697265625",
+    "possible_earlier_matches": [
+      "2021-09-17"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-10-05",
+    "value": "14566.7001953125",
+    "possible_earlier_matches": [
+      "2021-10-01"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2021-10-12",
+    "value": "14579.5400390625",
+    "possible_earlier_matches": [
+      "2021-10-08"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-01-04",
+    "value": "15741.5595703125",
+    "possible_earlier_matches": [
+      "2021-12-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-02-07",
+    "value": "13542.1201171875",
+    "possible_earlier_matches": [
+      "2022-01-26"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-03-02",
+    "value": "13694.6201171875",
+    "possible_earlier_matches": [
+      "2022-02-25"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-03-10",
+    "value": "12795.5498046875",
+    "possible_earlier_matches": [
+      "2022-03-08"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-04-06",
+    "value": "14261.5",
+    "possible_earlier_matches": [
+      "2022-04-01"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-05-03",
+    "value": "12334.6396484375",
+    "possible_earlier_matches": [
+      "2022-04-29"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-05-06",
+    "value": "12964.8603515625",
+    "possible_earlier_matches": [
+      "2022-05-04"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-05-10",
+    "value": "12144.66015625",
+    "possible_earlier_matches": [
+      "2022-05-06"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-06-02",
+    "value": "12081.3896484375",
+    "possible_earlier_matches": [
+      "2022-05-31"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-06-07",
+    "value": "12316.900390625",
+    "possible_earlier_matches": [
+      "2022-06-02"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-08-16",
+    "value": "13047.1904296875",
+    "possible_earlier_matches": [
+      "2022-08-12"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-09-13",
+    "value": "11862.1298828125",
+    "possible_earlier_matches": [
+      "2022-09-08"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-10-04",
+    "value": "10575.6201171875",
+    "possible_earlier_matches": [
+      "2022-09-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2022-10-11",
+    "value": "10652.400390625",
+    "possible_earlier_matches": [
+      "2022-10-07"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-01-03",
+    "value": "10478.08984375",
+    "possible_earlier_matches": [
+      "2022-12-29"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-01-30",
+    "value": "11095.1103515625",
+    "possible_earlier_matches": [
+      "2023-01-17"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-03-02",
+    "value": "11394.9404296875",
+    "possible_earlier_matches": [
+      "2023-02-24"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-04-06",
+    "value": "12221.91015625",
+    "possible_earlier_matches": [
+      "2023-03-31"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-05-02",
+    "value": "12226.580078125",
+    "possible_earlier_matches": [
+      "2023-04-28"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-05-08",
+    "value": "11966.400390625",
+    "possible_earlier_matches": [
+      "2023-05-04"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-06-07",
+    "value": "13229.4296875",
+    "possible_earlier_matches": [
+      "2023-06-05"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-06-26",
+    "value": "13502.2001953125",
+    "possible_earlier_matches": [
+      "2023-06-21"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-08-04",
+    "value": "13973.4501953125",
+    "possible_earlier_matches": [
+      "2023-08-02"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-08-07",
+    "value": "13909.240234375",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-08-08",
+    "value": "13994.400390625",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-08-09",
+    "value": "13884.3203125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-08-10",
+    "value": "13722.01953125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-08-11",
+    "value": "13737.990234375",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-08-16",
+    "value": "13788.330078125",
+    "possible_earlier_matches": [
+      "2023-08-14"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-10-04",
+    "value": "13092.849609375",
+    "possible_earlier_matches": [
+      "2023-09-27"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-10-11",
+    "value": "13431.33984375",
+    "possible_earlier_matches": [
+      "2023-10-06"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2023-12-19",
+    "value": "14904.8095703125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-01-02",
+    "value": "15095.1396484375",
+    "possible_earlier_matches": [
+      "2023-12-28"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-02-15",
+    "value": "15597.6796875",
+    "possible_earlier_matches": [
+      "2024-02-05"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-02-29",
+    "value": "16035.2998046875",
+    "possible_earlier_matches": [
+      "2024-02-27"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-03-04",
+    "value": "16091.919921875",
+    "possible_earlier_matches": [
+      "2024-02-29"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-04-08",
+    "value": "16277.4599609375",
+    "possible_earlier_matches": [
+      "2024-04-03"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-04-11",
+    "value": "16306.6396484375",
+    "possible_earlier_matches": [
+      "2024-04-09"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-05-02",
+    "value": "15657.8203125",
+    "possible_earlier_matches": [
+      "2024-04-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-05-07",
+    "value": "16156.330078125",
+    "possible_earlier_matches": [
+      "2024-05-03"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-05-16",
+    "value": "16511.1796875",
+    "possible_earlier_matches": [
+      "2024-05-14"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-06-07",
+    "value": "17187.900390625",
+    "possible_earlier_matches": [
+      "2024-06-05"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-06-11",
+    "value": "17133.130859375",
+    "possible_earlier_matches": [
+      "2024-06-07"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-07-26",
+    "value": "17997.349609375",
+    "possible_earlier_matches": [
+      "2024-07-23"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-08-16",
+    "value": "17192.599609375",
+    "possible_earlier_matches": [
+      "2024-08-14"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-09-19",
+    "value": "17683.98046875",
+    "possible_earlier_matches": [
+      "2024-09-13"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-10-04",
+    "value": "18189.169921875",
+    "possible_earlier_matches": [
+      "2024-09-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-10-11",
+    "value": "18182.919921875",
+    "possible_earlier_matches": [
+      "2024-10-08"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-10-23",
+    "value": "18579.76953125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-11-01",
+    "value": "18607.9296875",
+    "possible_earlier_matches": [
+      "2024-10-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-11-27",
+    "value": "19174.30078125",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2024-12-06",
+    "value": "19700.259765625",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-01-02",
+    "value": "19486.7890625",
+    "possible_earlier_matches": [
+      "2024-12-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-02-03",
+    "value": "20009.33984375",
+    "possible_earlier_matches": [
+      "2025-01-22"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-03-04",
+    "value": "18544.419921875",
+    "possible_earlier_matches": [
+      "2025-02-27"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-04-07",
+    "value": "17601.05078125",
+    "possible_earlier_matches": [
+      "2025-04-02"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-05-02",
+    "value": "17446.33984375",
+    "possible_earlier_matches": [
+      "2025-04-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-05-07",
+    "value": "17977.73046875",
+    "possible_earlier_matches": [
+      "2025-05-02"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-06-02",
+    "value": "19175.869140625",
+    "possible_earlier_matches": [
+      "2025-05-29"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-06-04",
+    "value": "19242.609375",
+    "possible_earlier_matches": [
+      "2025-06-02"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-06-09",
+    "value": "19298.44921875",
+    "possible_earlier_matches": [
+      "2025-06-05"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-08-18",
+    "value": "21710.669921875",
+    "possible_earlier_matches": [
+      "2025-08-14"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-09-30",
+    "value": "22484.0703125",
+    "possible_earlier_matches": [
+      "2025-09-26"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-10-13",
+    "value": "22844.05078125",
+    "possible_earlier_matches": [
+      "2025-10-02"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2025-10-27",
+    "value": "22941.80078125",
+    "possible_earlier_matches": [
+      "2025-10-23"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-01-02",
+    "value": "23419.080078125",
+    "possible_earlier_matches": [
+      "2025-12-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-02-23",
+    "value": "23066.470703125",
+    "possible_earlier_matches": [
+      "2026-02-11"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-03-03",
+    "value": "22878.380859375",
+    "possible_earlier_matches": [
+      "2026-02-26"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-04-07",
+    "value": "21879.1796875",
+    "possible_earlier_matches": [
+      "2026-04-02"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-05-04",
+    "value": "24892.310546875",
+    "possible_earlier_matches": [
+      "2026-04-30"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-05-06",
+    "value": "25067.80078125",
+    "possible_earlier_matches": [
+      "2026-05-04"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-06-04",
+    "value": "27093.900390625",
+    "possible_earlier_matches": [
+      "2026-06-02"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-07-13",
+    "value": "26206.890625",
+    "possible_earlier_matches": [
+      "2026-07-09"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-07-20",
+    "value": "25881.94921875",
+    "possible_earlier_matches": [
+      "2026-07-16"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-08-18",
+    "value": "26729.16015625",
+    "possible_earlier_matches": [
+      "2026-08-14"
+    ]
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-10-07",
+    "value": "27599.7890625",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^IXIC",
+    "csv_date": "2026-11-03",
+    "value": "25164.31640625",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-01-30",
+    "value": "12.100000381469727",
+    "possible_earlier_matches": [
+      "2020-01-17"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-03-02",
+    "value": "39.15999984741211",
+    "possible_earlier_matches": [
+      "2020-02-27"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-04-06",
+    "value": "57.060001373291016",
+    "possible_earlier_matches": [
+      "2020-04-01"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-04-16",
+    "value": "37.7599983215332",
+    "possible_earlier_matches": [
+      "2020-04-14"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-05-04",
+    "value": "31.229999542236328",
+    "possible_earlier_matches": [
+      "2020-04-29"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-05-06",
+    "value": "35.970001220703125",
+    "possible_earlier_matches": [
+      "2020-05-04"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-06-29",
+    "value": "33.84000015258789",
+    "possible_earlier_matches": [
+      "2020-06-24"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-08-18",
+    "value": "22.049999237060547",
+    "possible_earlier_matches": [
+      "2020-08-14"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-10-05",
+    "value": "26.270000457763672",
+    "possible_earlier_matches": [
+      "2020-09-29"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2020-10-12",
+    "value": "26.360000610351562",
+    "possible_earlier_matches": [
+      "2020-09-30",
+      "2020-10-08"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-01-04",
+    "value": "22.770000457763672",
+    "possible_earlier_matches": [
+      "2020-12-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-02-17",
+    "value": "20.8700008392334",
+    "possible_earlier_matches": [
+      "2021-02-05"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-03-02",
+    "value": "27.950000762939453",
+    "possible_earlier_matches": [
+      "2021-02-26"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-04-07",
+    "value": "17.329999923706055",
+    "possible_earlier_matches": [
+      "2021-04-01"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-05-03",
+    "value": "17.610000610351562",
+    "possible_earlier_matches": [
+      "2021-04-29"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-05-06",
+    "value": "19.479999542236328",
+    "possible_earlier_matches": [
+      "2021-05-04"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-05-20",
+    "value": "21.34000015258789",
+    "possible_earlier_matches": [
+      "2021-05-18"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-06-15",
+    "value": "15.649999618530273",
+    "possible_earlier_matches": [
+      "2021-06-11"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-08-12",
+    "value": "16.170000076293945",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-08-17",
+    "value": "15.449999809265137",
+    "possible_earlier_matches": [
+      "2021-08-13"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-09-23",
+    "value": "20.809999465942383",
+    "possible_earlier_matches": [
+      "2021-09-17"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-10-05",
+    "value": "21.100000381469727",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2021-10-12",
+    "value": "18.770000457763672",
+    "possible_earlier_matches": [
+      "2021-09-27",
+      "2021-10-08"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-01-04",
+    "value": "17.329999923706055",
+    "possible_earlier_matches": [
+      "2021-12-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-02-07",
+    "value": "31.959999084472656",
+    "possible_earlier_matches": [
+      "2022-01-26"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-03-02",
+    "value": "27.59000015258789",
+    "possible_earlier_matches": [
+      "2022-02-25"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-03-10",
+    "value": "35.130001068115234",
+    "possible_earlier_matches": [
+      "2022-03-08"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-04-06",
+    "value": "19.6299991607666",
+    "possible_earlier_matches": [
+      "2022-03-28",
+      "2022-04-01"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-05-03",
+    "value": "33.400001525878906",
+    "possible_earlier_matches": [
+      "2022-04-29"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-05-06",
+    "value": "25.420000076293945",
+    "possible_earlier_matches": [
+      "2022-05-04"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-05-10",
+    "value": "30.190000534057617",
+    "possible_earlier_matches": [
+      "2022-05-06"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-05-31",
+    "value": "25.719999313354492",
+    "possible_earlier_matches": [
+      "2022-05-27"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-06-02",
+    "value": "26.190000534057617",
+    "possible_earlier_matches": [
+      "2022-05-31"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-06-07",
+    "value": "24.719999313354492",
+    "possible_earlier_matches": [
+      "2022-06-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-06-21",
+    "value": "31.1299991607666",
+    "possible_earlier_matches": [
+      "2022-06-17"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-07-05",
+    "value": "26.700000762939453",
+    "possible_earlier_matches": [
+      "2022-07-01"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-08-16",
+    "value": "19.530000686645508",
+    "possible_earlier_matches": [
+      "2022-08-12"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-09-06",
+    "value": "25.469999313354492",
+    "possible_earlier_matches": [
+      "2022-09-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-09-13",
+    "value": "23.610000610351562",
+    "possible_earlier_matches": [
+      "2022-09-08"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-10-04",
+    "value": "31.6200008392334",
+    "possible_earlier_matches": [
+      "2022-09-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-10-11",
+    "value": "31.360000610351562",
+    "possible_earlier_matches": [
+      "2022-10-07"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2022-11-25",
+    "value": "20.350000381469727",
+    "possible_earlier_matches": [
+      "2022-11-23"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-01-03",
+    "value": "21.440000534057617",
+    "possible_earlier_matches": [
+      "2022-12-29"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-01-17",
+    "value": "18.350000381469727",
+    "possible_earlier_matches": [
+      "2023-01-13"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-01-30",
+    "value": "19.360000610351562",
+    "possible_earlier_matches": [
+      "2023-01-17"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-02-21",
+    "value": "20.020000457763672",
+    "possible_earlier_matches": [
+      "2023-02-17"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-03-02",
+    "value": "21.670000076293945",
+    "possible_earlier_matches": [
+      "2023-02-24"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-04-06",
+    "value": "18.700000762939453",
+    "possible_earlier_matches": [
+      "2023-03-31"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-05-02",
+    "value": "15.779999732971191",
+    "possible_earlier_matches": [
+      "2023-04-28"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-05-08",
+    "value": "20.09000015258789",
+    "possible_earlier_matches": [
+      "2023-05-04"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-05-30",
+    "value": "17.950000762939453",
+    "possible_earlier_matches": [
+      "2023-05-26"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-06-07",
+    "value": "14.729999542236328",
+    "possible_earlier_matches": [
+      "2023-06-05"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-06-20",
+    "value": "13.539999961853027",
+    "possible_earlier_matches": [
+      "2023-06-16"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-06-26",
+    "value": "13.199999809265137",
+    "possible_earlier_matches": [
+      "2023-06-21"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-07-05",
+    "value": "13.569999694824219",
+    "possible_earlier_matches": [
+      "2023-07-03"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-08-04",
+    "value": "16.09000015258789",
+    "possible_earlier_matches": [
+      "2023-08-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-08-16",
+    "value": "14.819999694824219",
+    "possible_earlier_matches": [
+      "2023-08-14"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-09-05",
+    "value": "13.09000015258789",
+    "possible_earlier_matches": [
+      "2023-09-01"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-10-04",
+    "value": "18.219999313354492",
+    "possible_earlier_matches": [
+      "2023-09-27"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-10-11",
+    "value": "17.450000762939453",
+    "possible_earlier_matches": [
+      "2023-10-06"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2023-11-24",
+    "value": "12.850000381469727",
+    "possible_earlier_matches": [
+      "2023-11-22"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-01-02",
+    "value": "12.470000267028809",
+    "possible_earlier_matches": [
+      "2023-12-14",
+      "2023-12-28"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-01-16",
+    "value": "12.699999809265137",
+    "possible_earlier_matches": [
+      "2024-01-10",
+      "2024-01-12"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-02-15",
+    "value": "13.670000076293945",
+    "possible_earlier_matches": [
+      "2024-02-05"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-02-20",
+    "value": "14.239999771118164",
+    "possible_earlier_matches": [
+      "2024-02-16"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-02-29",
+    "value": "13.430000305175781",
+    "possible_earlier_matches": [
+      "2024-02-27"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-03-04",
+    "value": "13.399999618530273",
+    "possible_earlier_matches": [
+      "2024-02-29"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-04-08",
+    "value": "14.329999923706055",
+    "possible_earlier_matches": [
+      "2024-03-18",
+      "2024-04-03"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-04-11",
+    "value": "14.979999542236328",
+    "possible_earlier_matches": [
+      "2024-04-09"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-05-02",
+    "value": "15.649999618530273",
+    "possible_earlier_matches": [
+      "2024-04-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-05-16",
+    "value": "13.420000076293945",
+    "possible_earlier_matches": [
+      "2024-05-14"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-05-28",
+    "value": "11.930000305175781",
+    "possible_earlier_matches": [
+      "2024-05-24"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-06-07",
+    "value": "12.630000114440918",
+    "possible_earlier_matches": [
+      "2024-06-05"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-06-11",
+    "value": "12.220000267028809",
+    "possible_earlier_matches": [
+      "2024-06-07"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-06-20",
+    "value": "12.300000190734863",
+    "possible_earlier_matches": [
+      "2024-06-18"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-07-05",
+    "value": "12.09000015258789",
+    "possible_earlier_matches": [
+      "2024-07-03"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-07-26",
+    "value": "14.720000267028809",
+    "possible_earlier_matches": [
+      "2024-07-23"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-08-16",
+    "value": "16.190000534057617",
+    "possible_earlier_matches": [
+      "2024-08-14"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-09-03",
+    "value": "15.0",
+    "possible_earlier_matches": [
+      "2024-08-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-09-19",
+    "value": "16.559999465942383",
+    "possible_earlier_matches": [
+      "2024-09-13"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-10-04",
+    "value": "16.729999542236328",
+    "possible_earlier_matches": [
+      "2024-09-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-10-11",
+    "value": "21.420000076293945",
+    "possible_earlier_matches": [
+      "2024-10-08"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-11-01",
+    "value": "20.350000381469727",
+    "possible_earlier_matches": [
+      "2024-10-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2024-11-29",
+    "value": "14.100000381469727",
+    "possible_earlier_matches": [
+      "2024-11-26",
+      "2024-11-27"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-01-02",
+    "value": "17.399999618530273",
+    "possible_earlier_matches": [
+      "2024-12-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-01-10",
+    "value": "17.700000762939453",
+    "possible_earlier_matches": [
+      "2025-01-08"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-01-21",
+    "value": "15.970000267028809",
+    "possible_earlier_matches": [
+      "2025-01-17"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-02-03",
+    "value": "15.100000381469727",
+    "possible_earlier_matches": [
+      "2025-01-22"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-02-18",
+    "value": "14.770000457763672",
+    "possible_earlier_matches": [
+      "2025-02-14"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-03-04",
+    "value": "21.1299991607666",
+    "possible_earlier_matches": [
+      "2025-02-27"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-04-07",
+    "value": "21.510000228881836",
+    "possible_earlier_matches": [
+      "2025-04-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-05-02",
+    "value": "24.700000762939453",
+    "possible_earlier_matches": [
+      "2025-04-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-05-07",
+    "value": "22.68000030517578",
+    "possible_earlier_matches": [
+      "2025-05-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-05-27",
+    "value": "22.290000915527344",
+    "possible_earlier_matches": [
+      "2025-05-23"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-06-02",
+    "value": "19.18000030517578",
+    "possible_earlier_matches": [
+      "2025-05-29"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-06-04",
+    "value": "18.360000610351562",
+    "possible_earlier_matches": [
+      "2025-06-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-06-09",
+    "value": "18.479999542236328",
+    "possible_earlier_matches": [
+      "2025-06-05"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-06-20",
+    "value": "20.139999389648438",
+    "possible_earlier_matches": [
+      "2025-06-18"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-07-07",
+    "value": "16.3799991607666",
+    "possible_earlier_matches": [
+      "2025-07-03"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-08-18",
+    "value": "14.829999923706055",
+    "possible_earlier_matches": [
+      "2025-08-14"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-09-02",
+    "value": "15.359999656677246",
+    "possible_earlier_matches": [
+      "2025-08-29"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-09-30",
+    "value": "15.289999961853027",
+    "possible_earlier_matches": [
+      "2025-09-04",
+      "2025-09-26"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-10-13",
+    "value": "16.6299991607666",
+    "possible_earlier_matches": [
+      "2025-09-23",
+      "2025-10-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-10-27",
+    "value": "17.299999237060547",
+    "possible_earlier_matches": [
+      "2025-10-23"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2025-11-28",
+    "value": "17.190000534057617",
+    "possible_earlier_matches": [
+      "2025-11-26"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-01-02",
+    "value": "14.329999923706055",
+    "possible_earlier_matches": [
+      "2025-12-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-01-20",
+    "value": "15.859999656677246",
+    "possible_earlier_matches": [
+      "2026-01-16"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-02-09",
+    "value": "20.3700008392334",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-02-23",
+    "value": "17.649999618530273",
+    "possible_earlier_matches": [
+      "2026-02-11"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-03-03",
+    "value": "18.6299991607666",
+    "possible_earlier_matches": [
+      "2026-02-04",
+      "2026-02-26"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-04-07",
+    "value": "23.8700008392334",
+    "possible_earlier_matches": [
+      "2026-04-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-05-04",
+    "value": "16.889999389648438",
+    "possible_earlier_matches": [
+      "2026-04-30"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-05-06",
+    "value": "18.290000915527344",
+    "possible_earlier_matches": [
+      "2026-05-04"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-05-26",
+    "value": "16.700000762939453",
+    "possible_earlier_matches": [
+      "2026-05-22"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-06-04",
+    "value": "15.770000457763672",
+    "possible_earlier_matches": [
+      "2026-06-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-06-22",
+    "value": "16.399999618530273",
+    "possible_earlier_matches": [
+      "2026-06-16",
+      "2026-06-18"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-07-06",
+    "value": "16.149999618530273",
+    "possible_earlier_matches": [
+      "2026-07-02"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-07-13",
+    "value": "15.84000015258789",
+    "possible_earlier_matches": [
+      "2026-07-09"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-07-20",
+    "value": "16.729999542236328",
+    "possible_earlier_matches": [
+      "2026-07-16"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-08-18",
+    "value": "14.25",
+    "possible_earlier_matches": [
+      "2026-08-14"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-09-08",
+    "value": "14.529999732971191",
+    "possible_earlier_matches": [
+      "2026-09-04"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-08",
+    "value": "15.520000457763672",
+    "possible_earlier_matches": [
+      "2026-10-05"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-13",
+    "value": "15.479999542236328",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-14",
+    "value": "15.289999961853027",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-15",
+    "value": "15.1899995803833",
+    "possible_earlier_matches": [
+      "2026-09-23"
+    ]
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-16",
+    "value": "17.479999542236328",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-20",
+    "value": "18.6200008392334",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-21",
+    "value": "18.6200008392334",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-23",
+    "value": "18.489999771118164",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-27",
+    "value": "19.18000030517578",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-28",
+    "value": "18.219999313354492",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-29",
+    "value": "17.489999771118164",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-10-30",
+    "value": "17.010000228881836",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-03",
+    "value": "18.829999923706055",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-04",
+    "value": "21.329999923706055",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-05",
+    "value": "18.540000915527344",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-06",
+    "value": "16.829999923706055",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-10",
+    "value": "23.969999313354492",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-11",
+    "value": "19.829999923706055",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-12",
+    "value": "18.649999618530273",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-13",
+    "value": "18.209999084472656",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-17",
+    "value": "20.0",
+    "possible_earlier_matches": []
+  },
+  {
+    "column": "^VIX",
+    "csv_date": "2026-11-18",
+    "value": "23.670000076293945",
+    "possible_earlier_matches": []
+  }
+]

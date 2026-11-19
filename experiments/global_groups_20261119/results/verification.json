@@ -1,0 +1,22 @@
+{
+  "cells_verified": 4200,
+  "baseline_tolerance": 1e-12,
+  "block_bootstrap_95": {
+    "no_us": [
+      -0.003364741496996016,
+      -5.7316718345055875e-05
+    ],
+    "no_asia": [
+      -0.0002816983783507904,
+      2.9341071661083377e-05
+    ],
+    "no_oi": [
+      -0.0006363337856467187,
+      0.0006522151553149035
+    ]
+  },
+  "seed": 17,
+  "block_days": 5,
+  "resamples": 5000,
+  "multiple_comparisons_adjusted": false
+}

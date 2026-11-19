@@ -1,0 +1,1513 @@
+{
+  "fits": [
+    {
+      "date": "2026-06-01",
+      "variant": "baseline",
+      "cutoff": "2026-05-29",
+      "training_rows": 154743
+    },
+    {
+      "date": "2026-06-01",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-05-29",
+      "training_rows": 154743
+    },
+    {
+      "date": "2026-06-02",
+      "variant": "baseline",
+      "cutoff": "2026-06-01",
+      "training_rows": 154843
+    },
+    {
+      "date": "2026-06-02",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-01",
+      "training_rows": 154843
+    },
+    {
+      "date": "2026-06-03",
+      "variant": "baseline",
+      "cutoff": "2026-06-02",
+      "training_rows": 154943
+    },
+    {
+      "date": "2026-06-03",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-02",
+      "training_rows": 154943
+    },
+    {
+      "date": "2026-06-04",
+      "variant": "baseline",
+      "cutoff": "2026-06-03",
+      "training_rows": 155043
+    },
+    {
+      "date": "2026-06-04",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-03",
+      "training_rows": 155043
+    },
+    {
+      "date": "2026-06-05",
+      "variant": "baseline",
+      "cutoff": "2026-06-04",
+      "training_rows": 155143
+    },
+    {
+      "date": "2026-06-05",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-04",
+      "training_rows": 155143
+    },
+    {
+      "date": "2026-06-08",
+      "variant": "baseline",
+      "cutoff": "2026-06-05",
+      "training_rows": 155243
+    },
+    {
+      "date": "2026-06-08",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-05",
+      "training_rows": 155243
+    },
+    {
+      "date": "2026-06-09",
+      "variant": "baseline",
+      "cutoff": "2026-06-08",
+      "training_rows": 155343
+    },
+    {
+      "date": "2026-06-09",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-08",
+      "training_rows": 155343
+    },
+    {
+      "date": "2026-06-10",
+      "variant": "baseline",
+      "cutoff": "2026-06-09",
+      "training_rows": 155443
+    },
+    {
+      "date": "2026-06-10",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-09",
+      "training_rows": 155443
+    },
+    {
+      "date": "2026-06-11",
+      "variant": "baseline",
+      "cutoff": "2026-06-10",
+      "training_rows": 155542
+    },
+    {
+      "date": "2026-06-11",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-10",
+      "training_rows": 155542
+    },
+    {
+      "date": "2026-06-12",
+      "variant": "baseline",
+      "cutoff": "2026-06-11",
+      "training_rows": 155642
+    },
+    {
+      "date": "2026-06-12",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-11",
+      "training_rows": 155642
+    },
+    {
+      "date": "2026-06-15",
+      "variant": "baseline",
+      "cutoff": "2026-06-12",
+      "training_rows": 155742
+    },
+    {
+      "date": "2026-06-15",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-12",
+      "training_rows": 155742
+    },
+    {
+      "date": "2026-06-16",
+      "variant": "baseline",
+      "cutoff": "2026-06-15",
+      "training_rows": 155842
+    },
+    {
+      "date": "2026-06-16",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-15",
+      "training_rows": 155842
+    },
+    {
+      "date": "2026-06-17",
+      "variant": "baseline",
+      "cutoff": "2026-06-16",
+      "training_rows": 155942
+    },
+    {
+      "date": "2026-06-17",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-16",
+      "training_rows": 155942
+    },
+    {
+      "date": "2026-06-18",
+      "variant": "baseline",
+      "cutoff": "2026-06-17",
+      "training_rows": 156042
+    },
+    {
+      "date": "2026-06-18",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-17",
+      "training_rows": 156042
+    },
+    {
+      "date": "2026-06-22",
+      "variant": "baseline",
+      "cutoff": "2026-06-18",
+      "training_rows": 156142
+    },
+    {
+      "date": "2026-06-22",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-18",
+      "training_rows": 156142
+    },
+    {
+      "date": "2026-06-23",
+      "variant": "baseline",
+      "cutoff": "2026-06-22",
+      "training_rows": 156242
+    },
+    {
+      "date": "2026-06-23",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-22",
+      "training_rows": 156242
+    },
+    {
+      "date": "2026-06-24",
+      "variant": "baseline",
+      "cutoff": "2026-06-23",
+      "training_rows": 156342
+    },
+    {
+      "date": "2026-06-24",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-23",
+      "training_rows": 156342
+    },
+    {
+      "date": "2026-06-25",
+      "variant": "baseline",
+      "cutoff": "2026-06-24",
+      "training_rows": 156442
+    },
+    {
+      "date": "2026-06-25",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-24",
+      "training_rows": 156442
+    },
+    {
+      "date": "2026-06-26",
+      "variant": "baseline",
+      "cutoff": "2026-06-25",
+      "training_rows": 156542
+    },
+    {
+      "date": "2026-06-26",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-25",
+      "training_rows": 156542
+    },
+    {
+      "date": "2026-06-29",
+      "variant": "baseline",
+      "cutoff": "2026-06-26",
+      "training_rows": 156642
+    },
+    {
+      "date": "2026-06-29",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-26",
+      "training_rows": 156642
+    },
+    {
+      "date": "2026-06-30",
+      "variant": "baseline",
+      "cutoff": "2026-06-29",
+      "training_rows": 156742
+    },
+    {
+      "date": "2026-06-30",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-29",
+      "training_rows": 156742
+    },
+    {
+      "date": "2026-07-01",
+      "variant": "baseline",
+      "cutoff": "2026-06-30",
+      "training_rows": 156842
+    },
+    {
+      "date": "2026-07-01",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-06-30",
+      "training_rows": 156842
+    },
+    {
+      "date": "2026-07-02",
+      "variant": "baseline",
+      "cutoff": "2026-07-01",
+      "training_rows": 156942
+    },
+    {
+      "date": "2026-07-02",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-01",
+      "training_rows": 156942
+    },
+    {
+      "date": "2026-07-03",
+      "variant": "baseline",
+      "cutoff": "2026-07-02",
+      "training_rows": 157042
+    },
+    {
+      "date": "2026-07-03",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-02",
+      "training_rows": 157042
+    },
+    {
+      "date": "2026-07-06",
+      "variant": "baseline",
+      "cutoff": "2026-07-03",
+      "training_rows": 157142
+    },
+    {
+      "date": "2026-07-06",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-03",
+      "training_rows": 157142
+    },
+    {
+      "date": "2026-07-07",
+      "variant": "baseline",
+      "cutoff": "2026-07-06",
+      "training_rows": 157242
+    },
+    {
+      "date": "2026-07-07",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-06",
+      "training_rows": 157242
+    },
+    {
+      "date": "2026-07-08",
+      "variant": "baseline",
+      "cutoff": "2026-07-07",
+      "training_rows": 157342
+    },
+    {
+      "date": "2026-07-08",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-07",
+      "training_rows": 157342
+    },
+    {
+      "date": "2026-07-09",
+      "variant": "baseline",
+      "cutoff": "2026-07-08",
+      "training_rows": 157442
+    },
+    {
+      "date": "2026-07-09",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-08",
+      "training_rows": 157442
+    },
+    {
+      "date": "2026-07-13",
+      "variant": "baseline",
+      "cutoff": "2026-07-09",
+      "training_rows": 157542
+    },
+    {
+      "date": "2026-07-13",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-09",
+      "training_rows": 157542
+    },
+    {
+      "date": "2026-07-14",
+      "variant": "baseline",
+      "cutoff": "2026-07-13",
+      "training_rows": 157642
+    },
+    {
+      "date": "2026-07-14",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-13",
+      "training_rows": 157642
+    },
+    {
+      "date": "2026-07-15",
+      "variant": "baseline",
+      "cutoff": "2026-07-14",
+      "training_rows": 157742
+    },
+    {
+      "date": "2026-07-15",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-14",
+      "training_rows": 157742
+    },
+    {
+      "date": "2026-07-16",
+      "variant": "baseline",
+      "cutoff": "2026-07-15",
+      "training_rows": 157842
+    },
+    {
+      "date": "2026-07-16",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-15",
+      "training_rows": 157842
+    },
+    {
+      "date": "2026-07-17",
+      "variant": "baseline",
+      "cutoff": "2026-07-16",
+      "training_rows": 157942
+    },
+    {
+      "date": "2026-07-17",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-16",
+      "training_rows": 157942
+    },
+    {
+      "date": "2026-07-20",
+      "variant": "baseline",
+      "cutoff": "2026-07-17",
+      "training_rows": 158042
+    },
+    {
+      "date": "2026-07-20",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-17",
+      "training_rows": 158042
+    },
+    {
+      "date": "2026-07-21",
+      "variant": "baseline",
+      "cutoff": "2026-07-20",
+      "training_rows": 158142
+    },
+    {
+      "date": "2026-07-21",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-20",
+      "training_rows": 158142
+    },
+    {
+      "date": "2026-07-22",
+      "variant": "baseline",
+      "cutoff": "2026-07-21",
+      "training_rows": 158242
+    },
+    {
+      "date": "2026-07-22",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-21",
+      "training_rows": 158242
+    },
+    {
+      "date": "2026-07-23",
+      "variant": "baseline",
+      "cutoff": "2026-07-22",
+      "training_rows": 158342
+    },
+    {
+      "date": "2026-07-23",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-22",
+      "training_rows": 158342
+    },
+    {
+      "date": "2026-07-24",
+      "variant": "baseline",
+      "cutoff": "2026-07-23",
+      "training_rows": 158442
+    },
+    {
+      "date": "2026-07-24",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-23",
+      "training_rows": 158442
+    },
+    {
+      "date": "2026-07-27",
+      "variant": "baseline",
+      "cutoff": "2026-07-24",
+      "training_rows": 158542
+    },
+    {
+      "date": "2026-07-27",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-24",
+      "training_rows": 158542
+    },
+    {
+      "date": "2026-07-28",
+      "variant": "baseline",
+      "cutoff": "2026-07-27",
+      "training_rows": 158642
+    },
+    {
+      "date": "2026-07-28",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-27",
+      "training_rows": 158642
+    },
+    {
+      "date": "2026-07-29",
+      "variant": "baseline",
+      "cutoff": "2026-07-28",
+      "training_rows": 158742
+    },
+    {
+      "date": "2026-07-29",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-28",
+      "training_rows": 158742
+    },
+    {
+      "date": "2026-07-30",
+      "variant": "baseline",
+      "cutoff": "2026-07-29",
+      "training_rows": 158842
+    },
+    {
+      "date": "2026-07-30",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-29",
+      "training_rows": 158842
+    },
+    {
+      "date": "2026-07-31",
+      "variant": "baseline",
+      "cutoff": "2026-07-30",
+      "training_rows": 158942
+    },
+    {
+      "date": "2026-07-31",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-30",
+      "training_rows": 158942
+    },
+    {
+      "date": "2026-08-03",
+      "variant": "baseline",
+      "cutoff": "2026-07-31",
+      "training_rows": 159042
+    },
+    {
+      "date": "2026-08-03",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-07-31",
+      "training_rows": 159042
+    },
+    {
+      "date": "2026-08-04",
+      "variant": "baseline",
+      "cutoff": "2026-08-03",
+      "training_rows": 159142
+    },
+    {
+      "date": "2026-08-04",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-03",
+      "training_rows": 159142
+    },
+    {
+      "date": "2026-08-05",
+      "variant": "baseline",
+      "cutoff": "2026-08-04",
+      "training_rows": 159242
+    },
+    {
+      "date": "2026-08-05",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-04",
+      "training_rows": 159242
+    },
+    {
+      "date": "2026-08-06",
+      "variant": "baseline",
+      "cutoff": "2026-08-05",
+      "training_rows": 159342
+    },
+    {
+      "date": "2026-08-06",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-05",
+      "training_rows": 159342
+    },
+    {
+      "date": "2026-08-07",
+      "variant": "baseline",
+      "cutoff": "2026-08-06",
+      "training_rows": 159442
+    },
+    {
+      "date": "2026-08-07",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-06",
+      "training_rows": 159442
+    },
+    {
+      "date": "2026-08-10",
+      "variant": "baseline",
+      "cutoff": "2026-08-07",
+      "training_rows": 159542
+    },
+    {
+      "date": "2026-08-10",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-07",
+      "training_rows": 159542
+    },
+    {
+      "date": "2026-08-11",
+      "variant": "baseline",
+      "cutoff": "2026-08-10",
+      "training_rows": 159642
+    },
+    {
+      "date": "2026-08-11",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-10",
+      "training_rows": 159642
+    },
+    {
+      "date": "2026-08-12",
+      "variant": "baseline",
+      "cutoff": "2026-08-11",
+      "training_rows": 159742
+    },
+    {
+      "date": "2026-08-12",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-11",
+      "training_rows": 159742
+    },
+    {
+      "date": "2026-08-13",
+      "variant": "baseline",
+      "cutoff": "2026-08-12",
+      "training_rows": 159842
+    },
+    {
+      "date": "2026-08-13",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-12",
+      "training_rows": 159842
+    },
+    {
+      "date": "2026-08-14",
+      "variant": "baseline",
+      "cutoff": "2026-08-13",
+      "training_rows": 159942
+    },
+    {
+      "date": "2026-08-14",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-13",
+      "training_rows": 159942
+    },
+    {
+      "date": "2026-08-17",
+      "variant": "baseline",
+      "cutoff": "2026-08-14",
+      "training_rows": 160042
+    },
+    {
+      "date": "2026-08-17",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-14",
+      "training_rows": 160042
+    },
+    {
+      "date": "2026-08-18",
+      "variant": "baseline",
+      "cutoff": "2026-08-17",
+      "training_rows": 160142
+    },
+    {
+      "date": "2026-08-18",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-17",
+      "training_rows": 160142
+    },
+    {
+      "date": "2026-08-19",
+      "variant": "baseline",
+      "cutoff": "2026-08-18",
+      "training_rows": 160242
+    },
+    {
+      "date": "2026-08-19",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-18",
+      "training_rows": 160242
+    },
+    {
+      "date": "2026-08-20",
+      "variant": "baseline",
+      "cutoff": "2026-08-19",
+      "training_rows": 160342
+    },
+    {
+      "date": "2026-08-20",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-19",
+      "training_rows": 160342
+    },
+    {
+      "date": "2026-08-21",
+      "variant": "baseline",
+      "cutoff": "2026-08-20",
+      "training_rows": 160442
+    },
+    {
+      "date": "2026-08-21",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-20",
+      "training_rows": 160442
+    },
+    {
+      "date": "2026-08-24",
+      "variant": "baseline",
+      "cutoff": "2026-08-21",
+      "training_rows": 160542
+    },
+    {
+      "date": "2026-08-24",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-21",
+      "training_rows": 160542
+    },
+    {
+      "date": "2026-08-25",
+      "variant": "baseline",
+      "cutoff": "2026-08-24",
+      "training_rows": 160642
+    },
+    {
+      "date": "2026-08-25",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-24",
+      "training_rows": 160642
+    },
+    {
+      "date": "2026-08-26",
+      "variant": "baseline",
+      "cutoff": "2026-08-25",
+      "training_rows": 160742
+    },
+    {
+      "date": "2026-08-26",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-25",
+      "training_rows": 160742
+    },
+    {
+      "date": "2026-08-27",
+      "variant": "baseline",
+      "cutoff": "2026-08-26",
+      "training_rows": 160842
+    },
+    {
+      "date": "2026-08-27",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-26",
+      "training_rows": 160842
+    },
+    {
+      "date": "2026-08-28",
+      "variant": "baseline",
+      "cutoff": "2026-08-27",
+      "training_rows": 160942
+    },
+    {
+      "date": "2026-08-28",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-27",
+      "training_rows": 160942
+    },
+    {
+      "date": "2026-08-31",
+      "variant": "baseline",
+      "cutoff": "2026-08-28",
+      "training_rows": 161042
+    },
+    {
+      "date": "2026-08-31",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-28",
+      "training_rows": 161042
+    },
+    {
+      "date": "2026-09-01",
+      "variant": "baseline",
+      "cutoff": "2026-08-31",
+      "training_rows": 161142
+    },
+    {
+      "date": "2026-09-01",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-08-31",
+      "training_rows": 161142
+    },
+    {
+      "date": "2026-09-02",
+      "variant": "baseline",
+      "cutoff": "2026-09-01",
+      "training_rows": 161242
+    },
+    {
+      "date": "2026-09-02",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-01",
+      "training_rows": 161242
+    },
+    {
+      "date": "2026-09-03",
+      "variant": "baseline",
+      "cutoff": "2026-09-02",
+      "training_rows": 161342
+    },
+    {
+      "date": "2026-09-03",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-02",
+      "training_rows": 161342
+    },
+    {
+      "date": "2026-09-04",
+      "variant": "baseline",
+      "cutoff": "2026-09-03",
+      "training_rows": 161442
+    },
+    {
+      "date": "2026-09-04",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-03",
+      "training_rows": 161442
+    },
+    {
+      "date": "2026-09-07",
+      "variant": "baseline",
+      "cutoff": "2026-09-04",
+      "training_rows": 161542
+    },
+    {
+      "date": "2026-09-07",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-04",
+      "training_rows": 161542
+    },
+    {
+      "date": "2026-09-08",
+      "variant": "baseline",
+      "cutoff": "2026-09-07",
+      "training_rows": 161642
+    },
+    {
+      "date": "2026-09-08",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-07",
+      "training_rows": 161642
+    },
+    {
+      "date": "2026-09-09",
+      "variant": "baseline",
+      "cutoff": "2026-09-08",
+      "training_rows": 161742
+    },
+    {
+      "date": "2026-09-09",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-08",
+      "training_rows": 161742
+    },
+    {
+      "date": "2026-09-10",
+      "variant": "baseline",
+      "cutoff": "2026-09-09",
+      "training_rows": 161842
+    },
+    {
+      "date": "2026-09-10",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-09",
+      "training_rows": 161842
+    },
+    {
+      "date": "2026-09-11",
+      "variant": "baseline",
+      "cutoff": "2026-09-10",
+      "training_rows": 161942
+    },
+    {
+      "date": "2026-09-11",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-10",
+      "training_rows": 161942
+    },
+    {
+      "date": "2026-09-14",
+      "variant": "baseline",
+      "cutoff": "2026-09-11",
+      "training_rows": 162042
+    },
+    {
+      "date": "2026-09-14",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-11",
+      "training_rows": 162042
+    },
+    {
+      "date": "2026-09-15",
+      "variant": "baseline",
+      "cutoff": "2026-09-14",
+      "training_rows": 162142
+    },
+    {
+      "date": "2026-09-15",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-14",
+      "training_rows": 162142
+    },
+    {
+      "date": "2026-09-16",
+      "variant": "baseline",
+      "cutoff": "2026-09-15",
+      "training_rows": 162242
+    },
+    {
+      "date": "2026-09-16",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-15",
+      "training_rows": 162242
+    },
+    {
+      "date": "2026-09-17",
+      "variant": "baseline",
+      "cutoff": "2026-09-16",
+      "training_rows": 162342
+    },
+    {
+      "date": "2026-09-17",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-16",
+      "training_rows": 162342
+    },
+    {
+      "date": "2026-09-18",
+      "variant": "baseline",
+      "cutoff": "2026-09-17",
+      "training_rows": 162442
+    },
+    {
+      "date": "2026-09-18",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-17",
+      "training_rows": 162442
+    },
+    {
+      "date": "2026-09-21",
+      "variant": "baseline",
+      "cutoff": "2026-09-18",
+      "training_rows": 162542
+    },
+    {
+      "date": "2026-09-21",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-18",
+      "training_rows": 162542
+    },
+    {
+      "date": "2026-09-22",
+      "variant": "baseline",
+      "cutoff": "2026-09-21",
+      "training_rows": 162642
+    },
+    {
+      "date": "2026-09-22",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-21",
+      "training_rows": 162642
+    },
+    {
+      "date": "2026-09-23",
+      "variant": "baseline",
+      "cutoff": "2026-09-22",
+      "training_rows": 162742
+    },
+    {
+      "date": "2026-09-23",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-22",
+      "training_rows": 162742
+    },
+    {
+      "date": "2026-09-24",
+      "variant": "baseline",
+      "cutoff": "2026-09-23",
+      "training_rows": 162842
+    },
+    {
+      "date": "2026-09-24",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-23",
+      "training_rows": 162842
+    },
+    {
+      "date": "2026-09-29",
+      "variant": "baseline",
+      "cutoff": "2026-09-24",
+      "training_rows": 162942
+    },
+    {
+      "date": "2026-09-29",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-24",
+      "training_rows": 162942
+    },
+    {
+      "date": "2026-09-30",
+      "variant": "baseline",
+      "cutoff": "2026-09-29",
+      "training_rows": 163042
+    },
+    {
+      "date": "2026-09-30",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-29",
+      "training_rows": 163042
+    },
+    {
+      "date": "2026-10-01",
+      "variant": "baseline",
+      "cutoff": "2026-09-30",
+      "training_rows": 163142
+    },
+    {
+      "date": "2026-10-01",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-09-30",
+      "training_rows": 163142
+    },
+    {
+      "date": "2026-10-02",
+      "variant": "baseline",
+      "cutoff": "2026-10-01",
+      "training_rows": 163242
+    },
+    {
+      "date": "2026-10-02",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-01",
+      "training_rows": 163242
+    },
+    {
+      "date": "2026-10-05",
+      "variant": "baseline",
+      "cutoff": "2026-10-02",
+      "training_rows": 163342
+    },
+    {
+      "date": "2026-10-05",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-02",
+      "training_rows": 163342
+    },
+    {
+      "date": "2026-10-06",
+      "variant": "baseline",
+      "cutoff": "2026-10-05",
+      "training_rows": 163442
+    },
+    {
+      "date": "2026-10-06",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-05",
+      "training_rows": 163442
+    },
+    {
+      "date": "2026-10-07",
+      "variant": "baseline",
+      "cutoff": "2026-10-06",
+      "training_rows": 163542
+    },
+    {
+      "date": "2026-10-07",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-06",
+      "training_rows": 163542
+    },
+    {
+      "date": "2026-10-08",
+      "variant": "baseline",
+      "cutoff": "2026-10-07",
+      "training_rows": 163642
+    },
+    {
+      "date": "2026-10-08",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-07",
+      "training_rows": 163642
+    },
+    {
+      "date": "2026-10-12",
+      "variant": "baseline",
+      "cutoff": "2026-10-08",
+      "training_rows": 163742
+    },
+    {
+      "date": "2026-10-12",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-08",
+      "training_rows": 163742
+    },
+    {
+      "date": "2026-10-13",
+      "variant": "baseline",
+      "cutoff": "2026-10-12",
+      "training_rows": 163842
+    },
+    {
+      "date": "2026-10-13",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-12",
+      "training_rows": 163842
+    },
+    {
+      "date": "2026-10-14",
+      "variant": "baseline",
+      "cutoff": "2026-10-13",
+      "training_rows": 163942
+    },
+    {
+      "date": "2026-10-14",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-13",
+      "training_rows": 163942
+    },
+    {
+      "date": "2026-10-15",
+      "variant": "baseline",
+      "cutoff": "2026-10-14",
+      "training_rows": 164042
+    },
+    {
+      "date": "2026-10-15",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-14",
+      "training_rows": 164042
+    },
+    {
+      "date": "2026-10-16",
+      "variant": "baseline",
+      "cutoff": "2026-10-15",
+      "training_rows": 164142
+    },
+    {
+      "date": "2026-10-16",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-15",
+      "training_rows": 164142
+    },
+    {
+      "date": "2026-10-19",
+      "variant": "baseline",
+      "cutoff": "2026-10-16",
+      "training_rows": 164242
+    },
+    {
+      "date": "2026-10-19",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-16",
+      "training_rows": 164242
+    },
+    {
+      "date": "2026-10-20",
+      "variant": "baseline",
+      "cutoff": "2026-10-19",
+      "training_rows": 164342
+    },
+    {
+      "date": "2026-10-20",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-19",
+      "training_rows": 164342
+    },
+    {
+      "date": "2026-10-21",
+      "variant": "baseline",
+      "cutoff": "2026-10-20",
+      "training_rows": 164442
+    },
+    {
+      "date": "2026-10-21",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-20",
+      "training_rows": 164442
+    },
+    {
+      "date": "2026-10-22",
+      "variant": "baseline",
+      "cutoff": "2026-10-21",
+      "training_rows": 164542
+    },
+    {
+      "date": "2026-10-22",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-21",
+      "training_rows": 164542
+    },
+    {
+      "date": "2026-10-27",
+      "variant": "baseline",
+      "cutoff": "2026-10-22",
+      "training_rows": 164642
+    },
+    {
+      "date": "2026-10-27",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-22",
+      "training_rows": 164642
+    },
+    {
+      "date": "2026-10-28",
+      "variant": "baseline",
+      "cutoff": "2026-10-27",
+      "training_rows": 164742
+    },
+    {
+      "date": "2026-10-28",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-27",
+      "training_rows": 164742
+    },
+    {
+      "date": "2026-10-29",
+      "variant": "baseline",
+      "cutoff": "2026-10-28",
+      "training_rows": 164842
+    },
+    {
+      "date": "2026-10-29",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-28",
+      "training_rows": 164842
+    },
+    {
+      "date": "2026-10-30",
+      "variant": "baseline",
+      "cutoff": "2026-10-29",
+      "training_rows": 164942
+    },
+    {
+      "date": "2026-10-30",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-29",
+      "training_rows": 164942
+    },
+    {
+      "date": "2026-11-02",
+      "variant": "baseline",
+      "cutoff": "2026-10-30",
+      "training_rows": 165042
+    },
+    {
+      "date": "2026-11-02",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-10-30",
+      "training_rows": 165042
+    },
+    {
+      "date": "2026-11-03",
+      "variant": "baseline",
+      "cutoff": "2026-11-02",
+      "training_rows": 165142
+    },
+    {
+      "date": "2026-11-03",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-02",
+      "training_rows": 165142
+    },
+    {
+      "date": "2026-11-04",
+      "variant": "baseline",
+      "cutoff": "2026-11-03",
+      "training_rows": 165242
+    },
+    {
+      "date": "2026-11-04",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-03",
+      "training_rows": 165242
+    },
+    {
+      "date": "2026-11-05",
+      "variant": "baseline",
+      "cutoff": "2026-11-04",
+      "training_rows": 165342
+    },
+    {
+      "date": "2026-11-05",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-04",
+      "training_rows": 165342
+    },
+    {
+      "date": "2026-11-06",
+      "variant": "baseline",
+      "cutoff": "2026-11-05",
+      "training_rows": 165442
+    },
+    {
+      "date": "2026-11-06",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-05",
+      "training_rows": 165442
+    },
+    {
+      "date": "2026-11-09",
+      "variant": "baseline",
+      "cutoff": "2026-11-06",
+      "training_rows": 165542
+    },
+    {
+      "date": "2026-11-09",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-06",
+      "training_rows": 165542
+    },
+    {
+      "date": "2026-11-10",
+      "variant": "baseline",
+      "cutoff": "2026-11-09",
+      "training_rows": 165642
+    },
+    {
+      "date": "2026-11-10",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-09",
+      "training_rows": 165642
+    },
+    {
+      "date": "2026-11-11",
+      "variant": "baseline",
+      "cutoff": "2026-11-10",
+      "training_rows": 165742
+    },
+    {
+      "date": "2026-11-11",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-10",
+      "training_rows": 165742
+    },
+    {
+      "date": "2026-11-12",
+      "variant": "baseline",
+      "cutoff": "2026-11-11",
+      "training_rows": 165842
+    },
+    {
+      "date": "2026-11-12",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-11",
+      "training_rows": 165842
+    },
+    {
+      "date": "2026-11-13",
+      "variant": "baseline",
+      "cutoff": "2026-11-12",
+      "training_rows": 165942
+    },
+    {
+      "date": "2026-11-13",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-12",
+      "training_rows": 165942
+    },
+    {
+      "date": "2026-11-16",
+      "variant": "baseline",
+      "cutoff": "2026-11-13",
+      "training_rows": 166042
+    },
+    {
+      "date": "2026-11-16",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-13",
+      "training_rows": 166042
+    },
+    {
+      "date": "2026-11-17",
+      "variant": "baseline",
+      "cutoff": "2026-11-16",
+      "training_rows": 166142
+    },
+    {
+      "date": "2026-11-17",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-16",
+      "training_rows": 166142
+    },
+    {
+      "date": "2026-11-18",
+      "variant": "baseline",
+      "cutoff": "2026-11-17",
+      "training_rows": 166242
+    },
+    {
+      "date": "2026-11-18",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-17",
+      "training_rows": 166242
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "baseline",
+      "cutoff": "2026-11-18",
+      "training_rows": 166342
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "us_same_csv_date",
+      "cutoff": "2026-11-18",
+      "training_rows": 166342
+    }
+  ],
+  "missing_phase1_dates": [],
+  "sources": {
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1101.csv": "6aab20af1dc24f640a138418f8c7be36e0cec533507e15e8720f58ccff24f2d8",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1102.csv": "6c65c834e6449c0a75bdec82de563792f0e05108b88fd8c188fc882084e91f95",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1216.csv": "e11e82d9fb7769a52f6f9cba08a6b8562abae45a13b51313cb3d181056f80f2c",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1301.csv": "c8142de1fd38ee94719eb4f699e12a8d4cd2d42f4d113e6e83b88612b771eda4",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1303.csv": "8f240c9a544b267335234520af63aa2c9a62fc1fe8eb67b178faf68e85de1d1d",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1326.csv": "ef6871e824c368cfe3e0ac5e9e5896224c3bfce9c5e31ce1417cbce7ce7ce033",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1402.csv": "ded5017c089d99b15f4b8bacdc8cdc6b39b7056f9dda1a559830ebbfa950bc99",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1476.csv": "8f643965a02d02dc1aec8ef6448df46854bba8b0af312cc72ac7121a113b978c",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1504.csv": "ba3952d2b45c0992841dff5e980f7c004855af4492ab52cf2a940ee4e1cf3571",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1519.csv": "166e0b6eab1f6f3702f9e09dcb032823305101637db688ddcd9c8c1910829bcd",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/1590.csv": "3cddc977ec312cd0d150eaf8f62ddd9f4c49af077e4d4a3ba7a07ac49d38e807",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2002.csv": "cbc7c57384303662a54f5403ea5556a6d3e112d7af0db82bfabeb9b6850e5ea6",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2059.csv": "5d1fdf2540739d31344b1bd809da43b6ecd770d1a3e1a27b793be31ab312d95a",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2105.csv": "bb9b5a36087d4217b6d95555367b20973eb7a2e73bcf9620c78a40f7a8a79e3d",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2207.csv": "593cae5d00ea3b07af22d54c011b6b7c8b9fc185e0d7dba913edb15246b3d1ff",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2301.csv": "b0eec84127d37ba9ba68b444d2f816c7714f7afc338a32032da53c911c6b7701",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2303.csv": "af539113cd11abd4c383958ac1ed5463063724c7e49b6845ed3ddeae72bb1dfb",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2308.csv": "26e4d0a5659757c9b1137427650f323c0b2bd80dd7fa34cb9aec606b23e4a013",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2317.csv": "92d4b831e565ee33440979a28e81aebffc53bb61bb7a8bcd9ba4c5d1a242ac34",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2324.csv": "b5e7e77707ab0d07a78ac2ed1ec90e285c4ec0d8ada9274f917d282b4aaa7d57",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2327.csv": "a7a6bcc14fdcff720a6ef9eed3100e1b2633ef2d23dfcc8541101224340686a0",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2330.csv": "b943bdfd40b9604cf22e9bf28c7a3d4f65fd4552100f40edbb41837396e7f950",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2344.csv": "807a104b2c22d55bbcd0ca3bed8914503c7b8f8d8b9ed81639dfae328ab66a90",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2345.csv": "0684ab2298f21196f7ee59d394730049cba9a064294accdc312e808b9ffc4cd7",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2356.csv": "a79fa3460fb151f93d4f8dc51e9bb2bdf5dc5657120cb99984038c3f6c44fef8",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2357.csv": "e05bdf85a8fc65a1afe11982c67a2b94b103f6ddee4a3c855104037b1a7d5631",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2360.csv": "0a7a4a6c8d51e04a1ca10a40f279caed305772c44b3a34456e702cb5bff605c0",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2368.csv": "36313524602ae545c960201955084245c3a1f06c02a6fae9027f901dcc39e5fd",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2376.csv": "f1934a6bc76bbe7e56bdd8c34aa6107599077784b31250dbd75f655df59561ec",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2377.csv": "1c0a37480ddb8eadbee46b2ffd000b21b98be0e181787978223242ef69f3461e",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2379.csv": "1d1346c975f307388d1155db79b255eefcdc88e1877049d445b8f6340ee0087d",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2382.csv": "d02d38aa392297a0c74dc3d8142ca99410c8fdae5c5d00775a438b9a662b32ad",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2383.csv": "7404651b6850965bf05ed52523c7ba5d0546bc9db1ef4e3363e82f5a8235ae53",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2395.csv": "3bcd00d70aa22cfd53be0065d762cfb7c381cc7588eb1b8c41ea0fe9a2040469",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2404.csv": "9d8fa47868323364e52f39a73f4c29aaccc09a7fecd5ec51b051c97b5260d230",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2408.csv": "78cd74763804e60b94a3b5dda4bdb437f5f2a22a3c5c9e75caa5bc7af56e4fa2",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2412.csv": "1cb41e2128610db9ea897fcfd6d58db7b1cb237a17c8a2fab9094f4568fb3e07",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2449.csv": "a1000c7dc9e04e9661afae3e1976a8934c0f851baeb7d3f17090f599328a3565",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2454.csv": "4b032ca793775790f82d5ea4f57cb43b7655b3eada7192c1954718da6ddb896f",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2474.csv": "6fb485cced9e49ed652c2ef56b92da8a7a05a2082043210143ae3d1b5ebe01c0",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2603.csv": "a04c48f6244a30651ce3349b81fd0cd505a1761f1a1f1ca3bfe2161b65199bd0",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2609.csv": "9f562d2eb88fb91b6e6e2124a00e5a2641c79c527f23e6e94eb325c3f7ee48fc",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2610.csv": "7eab852f598fae876e76a0a290a3255b3c4f491ac02f2fc3b462ff0522739c0e",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2615.csv": "edbca3f9b190766496cba2b4f07c64602d354dad4674c2a7884a7319cebbdce7",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2618.csv": "fcf2396d480da3b8ed72a84aed6bd21fd8f09ab9798e3d2d7714eadcd1f3b1f4",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2633.csv": "144f0340a62cbdde306b6b3b746383aab9cc11d234df4455f6f8dbb01f3abc7c",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2801.csv": "bee0b3e09ba001afe6a26dcd2da56fa8c42fe5b0e76935f53d2d0a2d7cd04760",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2812.csv": "60ee1ec02d5672dd804698f877b38fd00548b89a37380bfd185b44c87264692b",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2834.csv": "b3711f5924b78d50b913ccb0afd4db696053c464aaafb24f29f0a81c3256271e",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2880.csv": "7f295c30493775559084c686c3ee27678ae3edb7ab202d338d60b0a5c3cf1fcf",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2881.csv": "daf248907c8b78e72b4aa2518c958a0e18f7ea919578cb4ff99b83f03775dc0e",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2882.csv": "e42add4e17486980fa0c42cbb9e9ec596db3f12011c1c4d5b509ff3c766d6ea9",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2883.csv": "b7f81f8a6f9e50c462a610bfe2fa027288b47b48e47cd7e80425230017bd8354",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2884.csv": "38a6e81537ed37344e9a7645503a9ca3dd8e287eed18c37b917f6d1da5be43b1",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2885.csv": "f93d1adee2ba1eddf480e54e8a5624c4bc30ec69a7a1760b258f7661dcdd55cc",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2886.csv": "fb2dc061fe5765272921954576cc46a4a382ebc67979d8ffb9880dca93fa9dd2",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2887.csv": "a442cf3f055ce0dc635a2647435f10c4a960ee936c4f6059fb8706a6d6ff3f55",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2890.csv": "2ad9c99de2467fbbb579641d253070b814859d3054356d27515f141bb8ec9771",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2891.csv": "397f3461e2d0b17aa9b0c0c40b62bf10b6f842b76959cfee6ee6edac30bbba28",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2892.csv": "acc9b2a7488a0612db7e3067262c288a059665ec04a5dd275ebf18f159fbedd0",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/2912.csv": "88140147252421e27fba869e687c4c7439a631329e89a32b86275cf5d017c379",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3008.csv": "314b42786b089b0e4f2c1646289a046802f3f5030d3c6c2c3b999e933281f310",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3017.csv": "50bd852e7fd032e7540b8e8fbd97d04d703995aef60c4e1789e28b24a4db8bed",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3034.csv": "328fc8af7c398d177c80d8ea59752b8805e2e3f7458ad2b48d51cb4a5e58683d",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3036.csv": "b6ec06da043b2e6e5650ab7a22abfcdf15eb20bcade52bf9566f205e3d5395ba",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3037.csv": "a2373ec7ec31481045b9b2b1df80cdb8e995b909d53565b48e550576ca8407cd",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3044.csv": "df36d3b9fa42c80764fd4c70559af90676a42acf6a20e02033a5e9cc607d55be",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3045.csv": "374ea4ee19aa085781bca7443e73ed1ebe3fec20a96218cc97f263324fdf68f7",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3231.csv": "91af49ad8435829e07334711f0f711e9778083c1801590a4f5c3f520a078f250",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3293.csv": "c54ad463126c1c289d42b6eb25ab33a2175547cdb646933b743314e8c41c09a6",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3443.csv": "b98bc4e446e68e808fe2d2388e8e17a927cacab4a63431127fa316eb42b0e0f3",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3529.csv": "b2c191b363d4072c59172831a0552e51830b77bb466119b96d5b9f4eeaef19fa",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3533.csv": "43b7e82e6b2c0eb4771dab7be7ea38dc5e4b30e23d8cb140d03d787b138a8c5a",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3653.csv": "6d0089095ee3d42ae28b42011ee3981aa27576e92afa930f5de9d2439dd6f445",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3661.csv": "c822f34443a353bb6ee21bf004ee1072e88542fa89ddeca72c0995129ded83d7",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3665.csv": "38c92c87e54e52bbbabb6a91964fc1019d57d19d8a58a2aac0ed053764069f25",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3702.csv": "913cbac1fdd003033ed5f1fe6909513e78ec8aeaa02f48e43fa0862172e5840d",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/3711.csv": "42ae17d80ed5af71d44e388a78a5f1d3f1475dc9c2e1e5b5c1773a059c8acf0a",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/4904.csv": "c3687c9b48c1bf9c527b2ff6012cb3b3314e5a0259685e79f8baf393ddc66743",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/4938.csv": "656ab7fa39e9ae772c780f23384d5529e23fca8843b9907abd0c3671c802c3cd",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/4958.csv": "e7b9a5e19e5f8857b5a5c7df4ae56764244418202b97da980e4c249286ae7943",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/5269.csv": "2a846c613c7c6ea41fe366edcb05899d9dc112883e95aa53908e68c0d6d68f3a",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/5274.csv": "c060a7eb573380ea81080b8825b2a570fd1a78614b51526df68b86b732b32c6f",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/5347.csv": "d2a12e678b463fa050cad8137cc0a33794d103c9945e725c8ebda576623f4cbd",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/5871.csv": "471b235c4822dc804e175597a056d2286ef001a4c7ed57499b9af03ffa7e1de5",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/5876.csv": "a8a5320861f407e6865cc56b31c24c48b1e402158960fbc7abbdab4d491f8924",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/5880.csv": "464e1743d549a61484aac86c84870367d1ba71f1ff5b3f06478ad126ffc5f76e",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/6223.csv": "4d2c9f483246929aff672ccaffca663ef593c9f38f4d847159e2ddaeefa748bc",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/6274.csv": "cc6ec1b185262a60789d11f27667d1a7e37821dd2bbb102babe8fdec7902c3a0",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/6409.csv": "fa21ea32e636f91cef57c9b62864e0d09392aef6cbb098451abb5a5a1e6c68ea",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/6415.csv": "ef43d28d20fa209a0f2660752343dc49f930db2e7d1456c671ec9ac69e1b15d7",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/6446.csv": "87f2226dbc12dbd6335ac18d2eca57316128a66c73a689188a0a38eeaa6f2c93",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/6488.csv": "73a70568a98e8d058fe122ca0d190a7ec83105dc8dd22da648b40e41c9828402",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/6505.csv": "bf245a8d85e99e1aaf55b3437e049110a00b74c599da68b92a6620c57298fc7c",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/6669.csv": "03fba5a77aec4659fcd82b267743296c7c0c34a127a30008113ec9769764c5a8",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/8046.csv": "1526ce072193ced8883a291cf997e445076389c9368a9cef38418751c80e4828",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/8069.csv": "adaad697891a5d9c29d554d10c28e007883463804160e38ca13ca40214957dd6",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/8299.csv": "46c2db96363cffd57d6ab1039e3c2454ef1cd41291963be4374b8e3a9d0d6b77",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/8464.csv": "f2071d0d37f515c2282f627a06fb5ef91e6a82ffc72b62dbd481e1b7819062a5",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/9910.csv": "cd1f58cb37e2c7e0324fa23e8ce33280c860e398057196d81a5aef2d80c9f8fa",
+    "/Users/yuheng1101/Documents/ChatGPT/ML/final-project/data/snapshots/pool_latest_20261119/merged/global_data.csv": "3be132c9879db4fe43a91d0d8705c268d370a10e90ce421ec48648d46ed5d52b"
+  },
+  "limits": "Conditional same-CSV-day US premarket availability unproven. Phase1 is DAILY REFIT replay, not a static one-fit submission. Oct1 onward phase2 proxy not verified official session calendar. Historical repeated evaluation."
+}

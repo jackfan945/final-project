@@ -1,0 +1,122 @@
+[
+  {
+    "window": "full",
+    "variant": "baseline",
+    "days": 21,
+    "score": 0.005046356538347627,
+    "delta": 0.0,
+    "worst": -0.027605113610204755,
+    "better": 0,
+    "worse": 0
+  },
+  {
+    "window": "full",
+    "variant": "no_us",
+    "days": 21,
+    "score": 0.0031284137483176015,
+    "delta": -0.001917942790030026,
+    "worst": -0.03071289470483377,
+    "better": 4,
+    "worse": 8
+  },
+  {
+    "window": "full",
+    "variant": "no_asia",
+    "days": 21,
+    "score": 0.004951318865263156,
+    "delta": -9.503767308447122e-05,
+    "worst": -0.027605113610204755,
+    "better": 4,
+    "worse": 8
+  },
+  {
+    "window": "full",
+    "variant": "no_oi",
+    "days": 21,
+    "score": 0.00504153724533206,
+    "delta": -4.819293015567629e-06,
+    "worst": -0.027605113610204755,
+    "better": 7,
+    "worse": 8
+  },
+  {
+    "window": "old17",
+    "variant": "baseline",
+    "days": 17,
+    "score": 0.0032508919585193066,
+    "delta": 0.0,
+    "worst": -0.027605113610204755,
+    "better": 0,
+    "worse": 0
+  },
+  {
+    "window": "old17",
+    "variant": "no_us",
+    "days": 17,
+    "score": 0.0024082960147530615,
+    "delta": -0.0008425959437662453,
+    "worst": -0.03071289470483377,
+    "better": 4,
+    "worse": 5
+  },
+  {
+    "window": "old17",
+    "variant": "no_asia",
+    "days": 17,
+    "score": 0.003123770788997869,
+    "delta": -0.00012712116952143766,
+    "worst": -0.027605113610204755,
+    "better": 3,
+    "worse": 7
+  },
+  {
+    "window": "old17",
+    "variant": "no_oi",
+    "days": 17,
+    "score": 0.003705281710438709,
+    "delta": 0.0004543897519194024,
+    "worst": -0.027605113610204755,
+    "better": 6,
+    "worse": 6
+  },
+  {
+    "window": "last4",
+    "variant": "baseline",
+    "days": 4,
+    "score": 0.012677081002617989,
+    "delta": 0.0,
+    "worst": -0.004962033765384039,
+    "better": 0,
+    "worse": 0
+  },
+  {
+    "window": "last4",
+    "variant": "no_us",
+    "days": 4,
+    "score": 0.006188914115966896,
+    "delta": -0.006488166886651093,
+    "worst": -0.006370544734383539,
+    "better": 0,
+    "worse": 3
+  },
+  {
+    "window": "last4",
+    "variant": "no_asia",
+    "days": 4,
+    "score": 0.012718398189390625,
+    "delta": 4.131718677263612e-05,
+    "worst": -0.004554464624190442,
+    "better": 1,
+    "worse": 1
+  },
+  {
+    "window": "last4",
+    "variant": "no_oi",
+    "days": 4,
+    "score": 0.010720623268628798,
+    "delta": -0.0019564577339891906,
+    "worst": -0.003727850014358571,
+    "better": 1,
+    "worse": 2
+  }
+]

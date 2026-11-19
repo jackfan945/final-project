@@ -1,0 +1,11 @@
+{
+  "cells_verified": 2100,
+  "baseline_score_tolerance": 1e-12,
+  "block_bootstrap_95": [
+    -0.0030130663238530915,
+    0.0008114146074500166
+  ],
+  "block_days": 5,
+  "resamples": 5000,
+  "seed": 17
+}

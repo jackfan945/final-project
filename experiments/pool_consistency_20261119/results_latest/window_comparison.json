@@ -1,0 +1,56 @@
+{
+  "old_window": {
+    "days": 17,
+    "means": {
+      "baseline50": 0.0032508919585193066,
+      "consistent100": 0.002677902711695505,
+      "delta": -0.0005729892468238018,
+      "all_up": -0.0020566258818766237,
+      "all_down": 0.0020566258818766237
+    },
+    "better": 4,
+    "worse": 8,
+    "unchanged": 5,
+    "changed_cells": 80,
+    "worst": {
+      "baseline50": -0.027605113610204755,
+      "consistent100": -0.027605113610204755
+    }
+  },
+  "competition_dates": {
+    "days": 4,
+    "means": {
+      "baseline50": 0.012677081002617989,
+      "consistent100": 0.006445977346151493,
+      "delta": -0.006231103656466495,
+      "all_up": -0.024851551177723943,
+      "all_down": 0.024851551177723943
+    },
+    "better": 0,
+    "worse": 4,
+    "unchanged": 0,
+    "changed_cells": 28,
+    "worst": {
+      "baseline50": -0.004962033765384039,
+      "consistent100": -0.007268170000676651
+    }
+  },
+  "full": {
+    "days": 21,
+    "means": {
+      "baseline50": 0.005046356538347627,
+      "consistent100": 0.0033956312134966454,
+      "delta": -0.0016507253248509814,
+      "all_up": -0.00639851641441897,
+      "all_down": 0.00639851641441897
+    },
+    "better": 4,
+    "worse": 12,
+    "unchanged": 5,
+    "changed_cells": 108,
+    "worst": {
+      "baseline50": -0.027605113610204755,
+      "consistent100": -0.027605113610204755
+    }
+  }
+}

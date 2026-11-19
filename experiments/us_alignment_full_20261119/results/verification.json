@@ -1,0 +1,22 @@
+{
+  "verified_cells": 11700,
+  "verified_days": 117,
+  "prior21_reproduction_tolerance": 1e-12,
+  "bootstrap_intervals": {
+    "full": [
+      -0.0006304177014303925,
+      0.00041290479396162427
+    ],
+    "phase1": [
+      -0.0005350134948537195,
+      0.0004731414716881581
+    ],
+    "phase2_proxy": [
+      -0.0017539193887302748,
+      0.000948801169059755
+    ]
+  },
+  "block_days": 5,
+  "resamples": 5000,
+  "seed": 17
+}
