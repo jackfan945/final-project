@@ -1,0 +1,464 @@
+{
+  "phase1": {
+    "v3_top25": {
+      "days": 84,
+      "average": 0.001266561553852971,
+      "cumulative": 0.10639117052364953,
+      "worst": -0.017327967349747772
+    },
+    "v3_bounded": {
+      "days": 84,
+      "average": 1.5824530460346028e-05,
+      "cumulative": 0.0013292605586690698,
+      "worst": -0.01804184860575455
+    },
+    "weighted_logistic_top25": {
+      "days": 84,
+      "average": 0.0012620638833982182,
+      "cumulative": 0.10601336620545034,
+      "worst": -0.018234747626460452,
+      "delta": -0.0003778043181992038,
+      "best_delta_date": "2026-08-24",
+      "best_delta": 0.006021547677012892,
+      "delta_without_best": -0.006399351995212096,
+      "better": 41
+    },
+    "weighted_logistic_bounded": {
+      "days": 84,
+      "average": 0.001374529302373725,
+      "cumulative": 0.1154604613993929,
+      "worst": -0.01344021790876267,
+      "delta": 0.1141312008407238,
+      "best_delta_date": "2026-07-21",
+      "best_delta": 0.030597562361344782,
+      "delta_without_best": 0.08353363847937902,
+      "better": 53
+    },
+    "all_down_benchmark": {
+      "days": 84,
+      "average": -0.00020391905575190222,
+      "cumulative": -0.01712920068315978,
+      "worst": -0.02959687922170018
+    }
+  },
+  "phase2_proxy": {
+    "v3_top25": {
+      "days": 38,
+      "average": 0.0018852213922754392,
+      "cumulative": 0.07163841290646669,
+      "worst": -0.03643138757824527
+    },
+    "v3_bounded": {
+      "days": 38,
+      "average": 0.001119073930784858,
+      "cumulative": 0.042524809369824605,
+      "worst": -0.030397566835581976
+    },
+    "weighted_logistic_top25": {
+      "days": 38,
+      "average": 0.0020873197624245578,
+      "cumulative": 0.0793181509721332,
+      "worst": -0.03560805424491194,
+      "delta": 0.0076797380656665,
+      "best_delta_date": "2026-11-02",
+      "best_delta": 0.004197448039733246,
+      "delta_without_best": 0.0034822900259332545,
+      "better": 20
+    },
+    "weighted_logistic_bounded": {
+      "days": 38,
+      "average": 0.003014502694488872,
+      "cumulative": 0.11455110239057716,
+      "worst": -0.02351145372228631,
+      "delta": 0.07202629302075259,
+      "best_delta_date": "2026-11-23",
+      "best_delta": 0.029438562694288472,
+      "delta_without_best": 0.04258773032646411,
+      "better": 22
+    },
+    "all_down_benchmark": {
+      "days": 38,
+      "average": 0.0024296841367767376,
+      "cumulative": 0.092327997197516,
+      "worst": -0.037742089506545395
+    }
+  },
+  "precompetition": {
+    "v3_top25": {
+      "days": 29,
+      "average": 0.0028323264138316903,
+      "cumulative": 0.08213746600111901,
+      "worst": -0.013553320022498221
+    },
+    "v3_bounded": {
+      "days": 29,
+      "average": 0.0009720967768121982,
+      "cumulative": 0.02819080652755375,
+      "worst": -0.02760511361020475
+    },
+    "weighted_logistic_top25": {
+      "days": 29,
+      "average": 0.0028865821653381646,
+      "cumulative": 0.08371088279480678,
+      "worst": -0.010866378349745309,
+      "delta": 0.0015734167936877694,
+      "best_delta_date": "2026-11-02",
+      "best_delta": 0.004197448039733246,
+      "delta_without_best": -0.0026240312460454763,
+      "better": 14
+    },
+    "weighted_logistic_bounded": {
+      "days": 29,
+      "average": 0.0025301607038942906,
+      "cumulative": 0.07337466041293444,
+      "worst": -0.02351145372228631,
+      "delta": 0.04518385388538069,
+      "best_delta_date": "2026-11-06",
+      "best_delta": 0.027426378744943226,
+      "delta_without_best": 0.017757475140437462,
+      "better": 17
+    },
+    "all_down_benchmark": {
+      "days": 29,
+      "average": -0.0004602042721278058,
+      "cumulative": -0.013345923891706375,
+      "worst": -0.037742089506545395
+    }
+  },
+  "competition": {
+    "v3_top25": {
+      "days": 9,
+      "average": -0.001166561454961368,
+      "cumulative": -0.010499053094652312,
+      "worst": -0.03643138757824527
+    },
+    "v3_bounded": {
+      "days": 9,
+      "average": 0.0015926669824745396,
+      "cumulative": 0.014334002842270852,
+      "worst": -0.030397566835581976
+    },
+    "weighted_logistic_top25": {
+      "days": 9,
+      "average": -0.00048808131363039793,
+      "cumulative": -0.004392731822673577,
+      "worst": -0.03560805424491194,
+      "delta": 0.006106321271978731,
+      "best_delta_date": "2026-11-25",
+      "best_delta": 0.0037301006708593087,
+      "delta_without_best": 0.002376220601119422,
+      "better": 6
+    },
+    "weighted_logistic_bounded": {
+      "days": 9,
+      "average": 0.00457516021973808,
+      "cumulative": 0.04117644197764274,
+      "worst": -0.012222128810423989,
+      "delta": 0.026842439135371883,
+      "best_delta_date": "2026-11-23",
+      "best_delta": 0.029438562694288472,
+      "delta_without_best": -0.002596123558916589,
+      "better": 5
+    },
+    "all_down_benchmark": {
+      "days": 9,
+      "average": 0.011741546787691376,
+      "cumulative": 0.10567392108922236,
+      "worst": -0.025251666801186227
+    }
+  },
+  "latest_five": {
+    "v3_top25": {
+      "days": 5,
+      "average": -0.008258155314578955,
+      "cumulative": -0.041290776572894775,
+      "worst": -0.03643138757824527
+    },
+    "v3_bounded": {
+      "days": 5,
+      "average": -0.007274864233640222,
+      "cumulative": -0.036374321168201114,
+      "worst": -0.030397566835581976
+    },
+    "weighted_logistic_top25": {
+      "days": 5,
+      "average": -0.006831821398458056,
+      "cumulative": -0.03415910699229028,
+      "worst": -0.03560805424491194,
+      "delta": 0.0071316695806045,
+      "best_delta_date": "2026-11-25",
+      "best_delta": 0.0037301006708593087,
+      "delta_without_best": 0.003401568909745191,
+      "better": 4
+    },
+    "weighted_logistic_bounded": {
+      "days": 5,
+      "average": -0.0021475724705394246,
+      "cumulative": -0.010737862352697122,
+      "worst": -0.012222128810423989,
+      "delta": 0.025636458815503995,
+      "best_delta_date": "2026-11-23",
+      "best_delta": 0.029438562694288472,
+      "delta_without_best": -0.003802103878784477,
+      "better": 2
+    },
+    "all_down_benchmark": {
+      "days": 5,
+      "average": 0.001253543275665317,
+      "cumulative": 0.006267716378326585,
+      "worst": -0.025251666801186227
+    }
+  },
+  "2026-06": {
+    "v3_top25": {
+      "days": 21,
+      "average": 0.0009289041971228461,
+      "cumulative": 0.019506988139579767,
+      "worst": -0.011054481692186844
+    },
+    "v3_bounded": {
+      "days": 21,
+      "average": -0.0023763417778458946,
+      "cumulative": -0.0499031773347638,
+      "worst": -0.01630248594334931
+    },
+    "weighted_logistic_top25": {
+      "days": 21,
+      "average": 0.0013404945512911497,
+      "cumulative": 0.028150385577114148,
+      "worst": -0.007238336245232921,
+      "delta": 0.008643397437534384,
+      "best_delta_date": "2026-06-09",
+      "best_delta": 0.0059035339511435934,
+      "delta_without_best": 0.002739863486390791,
+      "better": 12
+    },
+    "weighted_logistic_bounded": {
+      "days": 21,
+      "average": -0.0008136980174333749,
+      "cumulative": -0.017087658366100874,
+      "worst": -0.01307216655513518,
+      "delta": 0.03281551896866292,
+      "best_delta_date": "2026-06-29",
+      "best_delta": 0.012912785256918666,
+      "delta_without_best": 0.019902733711744256,
+      "better": 14
+    },
+    "all_down_benchmark": {
+      "days": 21,
+      "average": -0.0015436852202737638,
+      "cumulative": -0.03241738962574904,
+      "worst": -0.02859369445659434
+    }
+  },
+  "2026-07": {
+    "v3_top25": {
+      "days": 22,
+      "average": 0.002016542038900475,
+      "cumulative": 0.04436392485581045,
+      "worst": -0.017327967349747772
+    },
+    "v3_bounded": {
+      "days": 22,
+      "average": 0.0022758566283412863,
+      "cumulative": 0.0500688458235083,
+      "worst": -0.01804184860575455
+    },
+    "weighted_logistic_top25": {
+      "days": 22,
+      "average": 0.0015521638077694887,
+      "cumulative": 0.03414760377092875,
+      "worst": -0.018234747626460452,
+      "delta": -0.01021632108488171,
+      "best_delta_date": "2026-07-23",
+      "best_delta": 0.002897268520052579,
+      "delta_without_best": -0.013113589604934289,
+      "better": 10
+    },
+    "weighted_logistic_bounded": {
+      "days": 22,
+      "average": 0.0038942917392037406,
+      "cumulative": 0.08567441826248229,
+      "worst": -0.008341086371415856,
+      "delta": 0.03560557243897398,
+      "best_delta_date": "2026-07-21",
+      "best_delta": 0.030597562361344782,
+      "delta_without_best": 0.005008010077629195,
+      "better": 11
+    },
+    "all_down_benchmark": {
+      "days": 22,
+      "average": 0.002812370552560395,
+      "cumulative": 0.0618721521563287,
+      "worst": -0.02959687922170018
+    }
+  },
+  "2026-08": {
+    "v3_top25": {
+      "days": 21,
+      "average": -0.0011507296443219687,
+      "cumulative": -0.02416532253076134,
+      "worst": -0.012866069274310821
+    },
+    "v3_bounded": {
+      "days": 21,
+      "average": -0.0015215407633170103,
+      "cumulative": -0.031952356029657215,
+      "worst": -0.016046775926664238
+    },
+    "weighted_logistic_top25": {
+      "days": 21,
+      "average": -0.000627784977494136,
+      "cumulative": -0.01318348452737686,
+      "worst": -0.01167924822539864,
+      "delta": 0.010981838003384484,
+      "best_delta_date": "2026-08-24",
+      "best_delta": 0.006021547677012892,
+      "delta_without_best": 0.004960290326371592,
+      "better": 11
+    },
+    "weighted_logistic_bounded": {
+      "days": 21,
+      "average": -0.00042788122944245675,
+      "cumulative": -0.008985505818291592,
+      "worst": -0.01344021790876267,
+      "delta": 0.022966850211365623,
+      "best_delta_date": "2026-08-25",
+      "best_delta": 0.010461671729433526,
+      "delta_without_best": 0.012505178481932097,
+      "better": 12
+    },
+    "all_down_benchmark": {
+      "days": 21,
+      "average": -0.003072494488985828,
+      "cumulative": -0.06452238426870238,
+      "worst": -0.018785879173634404
+    }
+  },
+  "2026-09": {
+    "v3_top25": {
+      "days": 20,
+      "average": 0.003334279002951033,
+      "cumulative": 0.06668558005902066,
+      "worst": -0.006551506519093513
+    },
+    "v3_bounded": {
+      "days": 20,
+      "average": 0.0016557974049790896,
+      "cumulative": 0.03311594809958179,
+      "worst": -0.01074122812857347
+    },
+    "weighted_logistic_top25": {
+      "days": 20,
+      "average": 0.002844943069239214,
+      "cumulative": 0.0568988613847843,
+      "worst": -0.006551506519093513,
+      "delta": -0.009786718674236361,
+      "best_delta_date": "2026-09-29",
+      "best_delta": 0.0010178487236478738,
+      "delta_without_best": -0.010804567397884235,
+      "better": 8
+    },
+    "weighted_logistic_bounded": {
+      "days": 20,
+      "average": 0.002792960366065155,
+      "cumulative": 0.05585920732130308,
+      "worst": -0.010080757445963645,
+      "delta": 0.022743259221721296,
+      "best_delta_date": "2026-09-21",
+      "best_delta": 0.004756475030433602,
+      "delta_without_best": 0.017986784191287693,
+      "better": 16
+    },
+    "all_down_benchmark": {
+      "days": 20,
+      "average": 0.0008969210527481483,
+      "cumulative": 0.017938421054962957,
+      "worst": -0.014156642085236785
+    }
+  },
+  "2026-10": {
+    "v3_top25": {
+      "days": 19,
+      "average": 0.0026056639497181824,
+      "cumulative": 0.049507615044645466,
+      "worst": -0.006052774074357814
+    },
+    "v3_bounded": {
+      "days": 19,
+      "average": 0.00040893182758045845,
+      "cumulative": 0.007769704724028709,
+      "worst": -0.008074637583585316
+    },
+    "weighted_logistic_top25": {
+      "days": 19,
+      "average": 0.0025696022985815916,
+      "cumulative": 0.04882244367305024,
+      "worst": -0.008288356111330721,
+      "delta": -0.0006851713715952169,
+      "best_delta_date": "2026-10-13",
+      "best_delta": 0.004078982804876347,
+      "delta_without_best": -0.004764154176471564,
+      "better": 10
+    },
+    "weighted_logistic_bounded": {
+      "days": 19,
+      "average": 0.0008654330821381405,
+      "cumulative": 0.016443228560624672,
+      "worst": -0.005998221659445749,
+      "delta": 0.008673523836595955,
+      "best_delta_date": "2026-10-13",
+      "best_delta": 0.006633030879400522,
+      "delta_without_best": 0.002040492957195433,
+      "better": 11
+    },
+    "all_down_benchmark": {
+      "days": 19,
+      "average": -0.0009454009686938522,
+      "cumulative": -0.017962618405183206,
+      "worst": -0.012734305949039135
+    }
+  },
+  "2026-11": {
+    "v3_top25": {
+      "days": 19,
+      "average": 0.0011647788348326969,
+      "cumulative": 0.022130797861821226,
+      "worst": -0.03643138757824527
+    },
+    "v3_bounded": {
+      "days": 19,
+      "average": 0.0018292160339892574,
+      "cumulative": 0.03475510464579589,
+      "worst": -0.030397566835581976
+    },
+    "weighted_logistic_top25": {
+      "days": 19,
+      "average": 0.0016050372262675235,
+      "cumulative": 0.030495707299082953,
+      "worst": -0.03560805424491194,
+      "delta": 0.008364909437261718,
+      "best_delta_date": "2026-11-02",
+      "best_delta": 0.004197448039733246,
+      "delta_without_best": 0.004167461397528473,
+      "better": 10
+    },
+    "weighted_logistic_bounded": {
+      "days": 19,
+      "average": 0.005163572306839606,
+      "cumulative": 0.09810787382995251,
+      "worst": -0.02351145372228631,
+      "delta": 0.06335276918415661,
+      "best_delta_date": "2026-11-23",
+      "best_delta": 0.029438562694288472,
+      "delta_without_best": 0.033914206489868134,
+      "better": 11
+    },
+    "all_down_benchmark": {
+      "days": 19,
+      "average": 0.005804769242247328,
+      "cumulative": 0.1102906156026992,
+      "worst": -0.037742089506545395
+    }
+  }
+}

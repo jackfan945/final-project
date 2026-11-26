@@ -1,0 +1,174 @@
+{
+  "phase1": {
+    "days": 84,
+    "methods": {
+      "v3": {
+        "total": 0.0013292605586690698,
+        "average": 1.582453046034622e-05,
+        "worst": -0.01804184860575455
+      },
+      "v3_rank_logistic_count": {
+        "total": 0.07957717568512358,
+        "average": 0.0009473473295848046,
+        "worst": -0.01630248594334931
+      },
+      "average_count": {
+        "total": 0.04145578820463504,
+        "average": 0.0004935212881504167,
+        "worst": -0.01630248594334931
+      },
+      "all_down": {
+        "total": -0.01712920068315978,
+        "average": -0.00020391905575190212,
+        "worst": -0.029596879221700182
+      }
+    },
+    "average_count_comparison": {
+      "v3": {
+        "delta": 0.04012652764596593,
+        "best_delta_day": "2026-07-21",
+        "best_delta": 0.01701039074516756,
+        "delta_without_best": 0.02311613690079837,
+        "better": 26,
+        "worse": 15
+      },
+      "v3_rank_logistic_count": {
+        "delta": -0.038121387480488586,
+        "best_delta_day": "2026-07-24",
+        "best_delta": 0.004078528943440718,
+        "delta_without_best": -0.042199916423929305,
+        "better": 18,
+        "worse": 24
+      }
+    }
+  },
+  "precompetition": {
+    "days": 29,
+    "methods": {
+      "v3": {
+        "total": 0.028190806527553743,
+        "average": 0.0009720967768121982,
+        "worst": -0.027605113610204755
+      },
+      "v3_rank_logistic_count": {
+        "total": 0.06756304729794012,
+        "average": 0.002329760251653108,
+        "worst": -0.027605113610204755
+      },
+      "average_count": {
+        "total": 0.05170957415979603,
+        "average": 0.0017830887641308976,
+        "worst": -0.027605113610204755
+      },
+      "all_down": {
+        "total": -0.013345923891706378,
+        "average": -0.00046020427212780567,
+        "worst": -0.037742089506545395
+      }
+    },
+    "average_count_comparison": {
+      "v3": {
+        "delta": 0.02351876763224229,
+        "best_delta_day": "2026-11-06",
+        "best_delta": 0.014919977201794589,
+        "delta_without_best": 0.0085987904304477,
+        "better": 9,
+        "worse": 6
+      },
+      "v3_rank_logistic_count": {
+        "delta": -0.015853473138144093,
+        "best_delta_day": "2026-11-13",
+        "best_delta": 0.001148325358851677,
+        "delta_without_best": -0.01700179849699577,
+        "better": 5,
+        "worse": 10
+      }
+    }
+  },
+  "competition": {
+    "days": 9,
+    "methods": {
+      "v3": {
+        "total": 0.014334002842270831,
+        "average": 0.0015926669824745374,
+        "worst": -0.03039756683558198
+      },
+      "v3_rank_logistic_count": {
+        "total": 0.04412453755827274,
+        "average": 0.004902726395363639,
+        "worst": -0.00925920688568047
+      },
+      "average_count": {
+        "total": 0.010589568453520173,
+        "average": 0.0011766187170577978,
+        "worst": -0.03643138757824527
+      },
+      "all_down": {
+        "total": 0.10567392108922236,
+        "average": 0.011741546787691374,
+        "worst": -0.025251666801186224
+      }
+    },
+    "average_count_comparison": {
+      "v3": {
+        "delta": -0.0037444343887506563,
+        "best_delta_day": "2026-11-19",
+        "best_delta": 0.002191780821917809,
+        "delta_without_best": -0.005936215210668465,
+        "better": 3,
+        "worse": 2
+      },
+      "v3_rank_logistic_count": {
+        "delta": -0.03353496910475257,
+        "best_delta_day": "2026-11-20",
+        "best_delta": 0.0011067193675889356,
+        "delta_without_best": -0.03464168847234151,
+        "better": 1,
+        "worse": 5
+      }
+    }
+  },
+  "latest_five": {
+    "days": 5,
+    "methods": {
+      "v3": {
+        "total": -0.036374321168201114,
+        "average": -0.007274864233640223,
+        "worst": -0.03039756683558198
+      },
+      "v3_rank_logistic_count": {
+        "total": -0.011049566016168652,
+        "average": -0.00220991320323373,
+        "worst": -0.00925920688568047
+      },
+      "average_count": {
+        "total": -0.042978014108643575,
+        "average": -0.008595602821728714,
+        "worst": -0.03643138757824527
+      },
+      "all_down": {
+        "total": 0.006267716378326592,
+        "average": 0.0012535432756653178,
+        "worst": -0.025251666801186224
+      }
+    },
+    "average_count_comparison": {
+      "v3": {
+        "delta": -0.006603692940442454,
+        "best_delta_day": "2026-11-26",
+        "best_delta": 0.00036036036036036535,
+        "delta_without_best": -0.00696405330080282,
+        "better": 1,
+        "worse": 2
+      },
+      "v3_rank_logistic_count": {
+        "delta": -0.03192844809247492,
+        "best_delta_day": "2026-11-20",
+        "best_delta": 0.0011067193675889356,
+        "delta_without_best": -0.03303516746006386,
+        "better": 1,
+        "worse": 2
+      }
+    }
+  }
+}

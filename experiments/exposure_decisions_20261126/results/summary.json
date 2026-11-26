@@ -1,0 +1,128 @@
+{
+  "calibration_days": 84,
+  "slope": -1.7345199023570328,
+  "intercept": -0.001565520040945847,
+  "strong_threshold": 0.0024655633872256127,
+  "windows": {
+    "calibration": {
+      "v3": {
+        "days": 84,
+        "cumulative": 0.0013292605586690698
+      },
+      "fixed25": {
+        "days": 84,
+        "cumulative": 0.10639117052364953
+      },
+      "no_cap": {
+        "days": 84,
+        "cumulative": -0.02620290258344742
+      },
+      "calibrated": {
+        "days": 84,
+        "cumulative": 0.19463652330994421
+      },
+      "calibrated_strong_uncapped": {
+        "days": 84,
+        "cumulative": 0.2032739027028223
+      },
+      "all_down": {
+        "days": 84,
+        "cumulative": -0.01712920068315978
+      },
+      "all_up": {
+        "days": 84,
+        "cumulative": 0.01712920068315978
+      }
+    },
+    "oct_to_precompetition": {
+      "v3": {
+        "days": 29,
+        "cumulative": 0.028190806527553743
+      },
+      "fixed25": {
+        "days": 29,
+        "cumulative": 0.08213746600111901
+      },
+      "no_cap": {
+        "days": 29,
+        "cumulative": 0.01791229207162468
+      },
+      "calibrated": {
+        "days": 29,
+        "cumulative": 0.10515917105514551
+      },
+      "calibrated_strong_uncapped": {
+        "days": 29,
+        "cumulative": 0.10804435944335672
+      },
+      "all_down": {
+        "days": 29,
+        "cumulative": -0.013345923891706378
+      },
+      "all_up": {
+        "days": 29,
+        "cumulative": 0.013345923891706378
+      }
+    },
+    "competition_to_1126": {
+      "v3": {
+        "days": 9,
+        "cumulative": 0.014334002842270831
+      },
+      "fixed25": {
+        "days": 9,
+        "cumulative": -0.010499053094652312
+      },
+      "no_cap": {
+        "days": 9,
+        "cumulative": 0.011800372523527673
+      },
+      "calibrated": {
+        "days": 9,
+        "cumulative": 0.039606462580299706
+      },
+      "calibrated_strong_uncapped": {
+        "days": 9,
+        "cumulative": 0.03914031717942377
+      },
+      "all_down": {
+        "days": 9,
+        "cumulative": 0.10567392108922236
+      },
+      "all_up": {
+        "days": 9,
+        "cumulative": -0.10567392108922236
+      }
+    },
+    "new_days": {
+      "v3": {
+        "days": 5,
+        "cumulative": -0.036374321168201114
+      },
+      "fixed25": {
+        "days": 5,
+        "cumulative": -0.041290776572894775
+      },
+      "no_cap": {
+        "days": 5,
+        "cumulative": -0.041052684300625905
+      },
+      "calibrated": {
+        "days": 5,
+        "cumulative": 0.005975523035787268
+      },
+      "calibrated_strong_uncapped": {
+        "days": 5,
+        "cumulative": 0.005509377634911327
+      },
+      "all_down": {
+        "days": 5,
+        "cumulative": 0.006267716378326592
+      },
+      "all_up": {
+        "days": 5,
+        "cumulative": -0.006267716378326592
+      }
+    }
+  }
+}
