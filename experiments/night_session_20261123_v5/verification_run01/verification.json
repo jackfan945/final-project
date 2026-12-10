@@ -1,0 +1,29 @@
+{
+  "original_files_checked": 197,
+  "original_files_altered": [],
+  "prediction_cells_independently_rescored": 1150,
+  "max_absolute_score_error": 6.938893903907228e-18,
+  "max_absolute_difference_vs_prior_strict_v3": 0.0,
+  "periods": [
+    {
+      "start": "2026-10-20",
+      "end": "2026-11-13",
+      "days": 17,
+      "mean_ar": 0.003250891958519303
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-23",
+      "days": 6,
+      "mean_ar": 0.00400494517236128
+    },
+    {
+      "start": "2026-10-20",
+      "end": "2026-11-23",
+      "days": 23,
+      "mean_ar": 0.0034476014925650363
+    }
+  ],
+  "night_candidate_validated": false,
+  "incomplete_night_history_rejected_without_output": true
+}

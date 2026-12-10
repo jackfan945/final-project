@@ -1,0 +1,1536 @@
+{
+  "source": "https://www.taifex.com.tw/cht/3/dlFutDailyMarketView",
+  "source_files_sha256": {
+    "data/latest/taifex/2020_fut/2020_fut.csv": "a59a172fa620af10266aa4bfbce58e2d6ca0e88b6df87a94b6fb156d8afb8c94",
+    "data/latest/taifex/2021_fut/2021_fut.csv": "e411bc49c12f8427a2dcda1bdc298f7faadfdc65f219fc74aa400047ea42c7a3",
+    "data/latest/taifex/2022_fut/2022_fut.csv": "eebfe2b3f87dca210f20c1fbcd997aa7188f70e6bb5c288b59f9a246b19e830e",
+    "data/latest/taifex/2023_fut/2023_fut.csv": "edb221961d84236dfacd24ed3a446350ec1c77bd0e6f72596f2dc6e3002e4e63",
+    "data/latest/taifex/2024_fut/2024_fut.csv": "a446e177322da4e86a3988fdd5ae551bfcd36b60ca5cc1e3fe11a5d18e8621a8",
+    "data/latest/taifex/2025_fut/2025_fut.csv": "f697b90b8d849609a5780eb68aeca70618f87125078e9b94192a0a17b6430bba",
+    "data/latest/taifex/2026-01-01to2026-01-25.csv": "fff29c2bb938ebd14082c97e9fac57dfda9740859879457645e7d1cf206c1a86",
+    "data/latest/taifex/2026-01-26to2026-02-25.csv": "920c3aec5eb6b2da98ada6d988b769a03e96d82800f1c02fe9efccfcc1d198b8",
+    "data/latest/taifex/2026-02-26to2026-03-25.csv": "c5842c37912e2b4c4054f462812d8a55928485c82d77cb0ee68ec7412ecf5685",
+    "data/latest/taifex/2026-03-26to2026-04-25.csv": "b64c923d5522b171dea3e5a21566f630e238a7ca34f3bbdaea7fa5c7e6ebf660",
+    "data/latest/taifex/2026-04-26to2026-05-25.csv": "e6b7b496012fec58a89bfa3651125265cd9d3eae6b70b737e20fb1ffe536ce9f",
+    "data/latest/taifex/2026-05-26to2026-06-25.csv": "52e49ccea822998724579d996645088e6d63e4814d7c2d139093682d1090017b",
+    "data/latest/taifex/2026-06-26to2026-07-25.csv": "248a07ecb63d4acbb481a2795f9ccf15a3e6546862c6294bfc5a65b6f20830e9",
+    "data/latest/taifex/2026-07-26to2026-08-25.csv": "bf877e519331f325e47d8cd0d92d85fcf84a8d640fa9365feb940b42c5dc9a16",
+    "data/latest/taifex/2026-08-26to2026-09-25.csv": "250e44d63a9b08618ce7c6a6d9599f0f46d5e0298e67b49cf92010026808dd99",
+    "data/latest/taifex/2026-09-26to2026-10-25.csv": "d39f1b969d2da100f97ed8afe6c70e3560c87295c4bd842f4d20c595a4632692",
+    "data/latest/taifex/2026-10-26to2026-11-25.csv": "ab020d916071f961f961def198ec27a755b5a42e8e7c4654ab79daff5840959d"
+  },
+  "session": "TX monthly nearest valid, night only",
+  "days": 1675,
+  "first_date": "2020-01-02",
+  "last_date": "2026-11-25",
+  "rejected_rows": [
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 15463,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 266945,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 291815,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 291817,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 354701,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 357239,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 359768,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 361024,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2020_fut/2020_fut.csv",
+      "line": 361028,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 69,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 38965,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 54754,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 74327,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 144621,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 176576,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 179212,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 179214,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 192350,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 196337,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 202977,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 205629,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 208283,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 208285,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 212266,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 216254,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 228447,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 228449,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 229817,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 232561,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 233938,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 238057,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 238059,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 238061,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 239434,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 246290,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 247668,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 278908,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 280307,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 284509,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 285910,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 296185,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 296187,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 297593,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 300409,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 300411,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 304635,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 307455,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 311670,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 314477,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 314479,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 315863,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 315865,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 317255,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 318646,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 318648,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 322830,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 331715,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 348534,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 351322,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 376380,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 377800,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 379218,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 379220,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 384871,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 386269,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 386271,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 389065,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 390461,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2021_fut/2021_fut.csv",
+      "line": 393247,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 87,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 9852,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 33093,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 34495,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 71582,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 102896,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 104283,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 422576,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2022_fut/2022_fut.csv",
+      "line": 422578,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 3019,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 10339,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 44371,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 44375,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 101413,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 101415,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 119185,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 137039,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 137041,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 138571,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 152315,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 230786,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 277611,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 279196,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 280778,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 293029,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 318535,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 396083,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2023_fut/2023_fut.csv",
+      "line": 422797,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 16010,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 47048,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 51930,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 53557,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 99560,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 101177,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 102793,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 113759,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 118607,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 136354,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 159697,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 161345,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 177825,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 246993,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 248648,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 273693,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 299460,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 318890,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 335653,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 348108,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 353469,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 360493,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 363997,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 377912,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 381453,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 386761,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 388530,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 390299,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 392068,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 393836,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 402625,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 404387,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 406147,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 407905,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 407907,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 409663,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 409665,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 423434,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 430670,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 446914,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 455928,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 471756,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 497138,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 498939,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2024_fut/2024_fut.csv",
+      "line": 504342,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 137,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 21757,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 21759,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 25365,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 41430,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 57973,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 86291,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 95469,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 104601,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 110062,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 111881,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 139488,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 141305,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 178840,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 188022,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 189856,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 189858,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 193530,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 200854,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 202685,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 202689,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 204525,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 215704,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 217539,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 224889,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 232167,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 233979,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 239435,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 246822,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 246824,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 250526,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 260424,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 269679,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 271529,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 273380,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 280790,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 290025,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 297434,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 297436,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 301149,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 315719,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 317606,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 319493,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 330820,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 334586,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 345831,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 347721,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 349603,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 349605,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 360079,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 361972,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 367644,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 369534,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 373314,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 380874,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 388354,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 390217,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 392077,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 395796,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 408689,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 408691,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 414264,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 416139,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 418015,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 419888,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 419890,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 434824,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 440422,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 454677,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 456564,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 465992,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 469767,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 469769,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 490528,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 501088,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 510515,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 518052,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 531166,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 534897,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2025_fut/2025_fut.csv",
+      "line": 536762,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-01-01to2026-01-25.csv",
+      "line": 121,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-01-26to2026-02-25.csv",
+      "line": 95,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-01-26to2026-02-25.csv",
+      "line": 143,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-01-26to2026-02-25.csv",
+      "line": 145,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-02-26to2026-03-25.csv",
+      "line": 204,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-02-26to2026-03-25.csv",
+      "line": 228,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-03-26to2026-04-25.csv",
+      "line": 49,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-03-26to2026-04-25.csv",
+      "line": 61,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-03-26to2026-04-25.csv",
+      "line": 73,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-03-26to2026-04-25.csv",
+      "line": 133,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-03-26to2026-04-25.csv",
+      "line": 157,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-03-26to2026-04-25.csv",
+      "line": 204,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-04-26to2026-05-25.csv",
+      "line": 49,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-04-26to2026-05-25.csv",
+      "line": 133,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-04-26to2026-05-25.csv",
+      "line": 145,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-05-26to2026-06-25.csv",
+      "line": 13,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-05-26to2026-06-25.csv",
+      "line": 73,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-05-26to2026-06-25.csv",
+      "line": 85,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-05-26to2026-06-25.csv",
+      "line": 97,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-05-26to2026-06-25.csv",
+      "line": 205,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-05-26to2026-06-25.csv",
+      "line": 228,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-05-26to2026-06-25.csv",
+      "line": 240,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 23,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 95,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 97,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 107,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 145,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 157,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 204,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 214,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-06-26to2026-07-25.csv",
+      "line": 238,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 11,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 35,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 73,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 95,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 119,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 121,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 145,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 157,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 181,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 191,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 193,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 205,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 217,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 240,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 250,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-07-26to2026-08-25.csv",
+      "line": 262,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-08-26to2026-09-25.csv",
+      "line": 11,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-08-26to2026-09-25.csv",
+      "line": 13,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-08-26to2026-09-25.csv",
+      "line": 25,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-08-26to2026-09-25.csv",
+      "line": 37,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-08-26to2026-09-25.csv",
+      "line": 119,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-08-26to2026-09-25.csv",
+      "line": 121,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-08-26to2026-09-25.csv",
+      "line": 216,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-08-26to2026-09-25.csv",
+      "line": 252,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 21,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 33,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 45,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 61,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 73,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 121,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 133,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 167,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-09-26to2026-10-25.csv",
+      "line": 181,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 35,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 37,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 47,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 69,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 71,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 107,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 117,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 141,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 143,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 169,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 181,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 191,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 214,
+      "reason": "Missing/nonpositive OHLC or volume"
+    },
+    {
+      "source": "data/latest/taifex/2026-10-26to2026-11-25.csv",
+      "line": 216,
+      "reason": "Missing/nonpositive OHLC or volume"
+    }
+  ],
+  "features": [
+    "tx_night_return",
+    "tx_night_range",
+    "tx_night_close_position"
+  ],
+  "availability": "07:00 on attributed date is an assumption; validate live release before production",
+  "session_granularity": "session OHLC summary, not intranight minute path",
+  "retrieved_at": "2026-11-25T01:44:38.488840+00:00"
+}

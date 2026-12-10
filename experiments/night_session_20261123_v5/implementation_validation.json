@@ -1,0 +1,21 @@
+{
+  "status": "IMPLEMENTATION_TESTED_REAL_NIGHT_COMPARISON_PENDING",
+  "unittest_command": "python -B -m unittest discover -s experiments/night_session_20261123_v5 -p test_night.py -v",
+  "tests_passed": 13,
+  "tests_failed": 0,
+  "test_data": "synthetic correctness fixtures only; never reported as real model performance",
+  "baseline_actual_days": 23,
+  "real_night_example_days": 2,
+  "original_files_altered": [],
+  "source_sha256": {
+    "legacy_snapshot.py": "6c687240829f229f6e58947e9bba58ccbf34c621b74dfb54e05c636eeb82a949",
+    "night_data.py": "65a64b09968617333a3241a5b7cf0f207da657df5e6a9a595b8d7daf9b8c7350",
+    "night_v5.py": "7e3e8d8fdc684182863f7eae513694645cfdeb3ecfcecad44dc44ad33fa6fda6",
+    "test_night.py": "9aa89514285abd8b4eb8c65d978188674108138329081e643b6545316f303b31",
+    "v3_frozen.py": "08a0abe3144bf0c8f934024a70c0705816f604c2470812e2ad28bcac09c5d073",
+    "verify_baseline.py": "6ec716bf2f7a1cd9ea16890356ada7f04db0079c0d6dd892666fdc340f852892"
+  },
+  "download_status": "DNS failure at first historical request; see data/external/taifex/night_20261123_fetch01/fetch_failure.json",
+  "candidate_real_training_completed": false,
+  "candidate_real_backtest_completed": false
+}
