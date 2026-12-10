@@ -1,0 +1,13 @@
+﻿model,period,below10,above40,at10,at40,delta,wins,ties,losses,excluded,without_extreme
+cart_bound,phase1,0,0,0,0,0.0,0,84,0,2026-06-01,0.0
+cart_bound,early,0,0,0,0,0.0,0,29,0,2026-10-01,0.0
+cart_bound,competition,0,0,0,0,0.0,0,9,0,2026-11-16,0.0
+cart_bound,extension,0,0,0,0,0.0,0,8,0,2026-11-27,0.0
+mlp_bound,phase1,0,0,0,0,0.0,0,84,0,2026-06-01,0.0
+mlp_bound,early,0,1,0,0,-0.0008623752269009457,0,28,1,2026-11-09,0.0
+mlp_bound,competition,1,0,0,0,-0.0007618520492960239,0,8,1,2026-11-24,0.0
+mlp_bound,extension,0,0,0,0,0.0,0,8,0,2026-11-27,0.0
+ridge_bound,phase1,0,0,0,0,0.0,0,84,0,2026-06-01,0.0
+ridge_bound,early,0,0,0,0,0.0,0,29,0,2026-10-01,0.0
+ridge_bound,competition,0,0,0,0,0.0,0,9,0,2026-11-16,0.0
+ridge_bound,extension,0,0,0,0,0.0,0,8,0,2026-11-27,0.0
