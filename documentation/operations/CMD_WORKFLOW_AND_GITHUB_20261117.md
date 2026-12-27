@@ -2,7 +2,7 @@
 
 適用 Windows「命令提示字元 CMD」，不是 PowerShell。以下每一行都是完整指令：**一次執行一行，確認成功後再執行下一步**；不使用 `^` 多行接續。
 
-目前建議使用 **v3 bounded（up 限制 10～40 檔）**。v4 市場目標改為 50 檔的實驗未勝出，沒有取代 v3。
+更新日期為 2026-12-14。目前建議使用 **深度 2 的梯度提升樹排序＋MLP 預測上漲家數 K（0～50 檔）**。以下以完整資料截至 12/11、預測 12/14 為例。
 
 ## 1. 進入專案
 
@@ -17,16 +17,16 @@ cd /d "C:\Users\User\Desktop\NTU\115-1\HTML\final-project"
 - 原始 ZIP 永久另存於 `data\snapshots\`，例如 `downloaded_20261117_0800_asof_20261116.zip`。下載日和最後已完成交易日分開記錄，不覆寫舊快照。
 - 解壓後更新工作用的 `data\latest\market\股票代碼.csv` 及 `data\latest\global\global_data.csv`，不要意外多套一層 `data\latest\data\market\`。
 - `data\history\` 為既有歷史輸入。若下載檔範圍或格式改變，先檢查，避免把不相同版本的歷史價格直接強制拼接。
-- 官方每日範本存為 `templates\phase2\YYYY-MM-DD.csv`，例如 `2026-11-17.csv`。日期取自 CSV 表頭，不是檔名或輸出目錄名稱。
+- 官方每日範本存為 `templates\phase2\YYYY-MM-DD.csv`，例如 `2026-12-14.csv`。日期取自 CSV 表頭，不是檔名或輸出目錄名稱。
 - 根目錄 `sample_submission.csv` 是 Phase 1 的 84 日期範本，不要拿來做單日 Phase 2 預測。
 
 檢查每日範本表頭：
 
 ```cmd
-.\.venv\Scripts\python.exe -c "import csv; f=open('templates/phase2/2026-11-17.csv',encoding='utf-8-sig'); print(next(csv.reader(f))); f.close()"
+.\.venv\Scripts\python.exe -c "import csv; f=open('templates/phase2/2026-12-14.csv',encoding='utf-8-sig'); print(next(csv.reader(f))); f.close()"
 ```
 
-應顯示 `['id', '2026-11-17']`（ID 欄名仍以官方範本為準）。
+應顯示 `['id', '2026-12-14']`（ID 欄名仍以官方範本為準）。
 
 ## 3. 合併資料
 
@@ -38,10 +38,10 @@ cd /d "C:\Users\User\Desktop\NTU\115-1\HTML\final-project"
 
 ## 4. 清理與稽核
 
-以下範例使用截至 **2026-11-16** 已完成資料；輸出名稱 `_02` 只是避免和已有 `_01` 混淆，仍須確認該目錄尚不存在。
+以下範例使用截至 **2026-12-11** 的完整有效資料；清理及預測均使用 tree_mlp_01 批次名稱，執行前須確認兩個輸出目錄尚不存在。
 
 ```cmd
-.\.venv\Scripts\python.exe clean_data.py --stock-dir data/merged --global-file data/merged/global_data.csv --output-dir data/cleaned/2026-11-16_v3_02 --as-of 2026-11-16
+.\.venv\Scripts\python.exe clean_data.py --stock-dir data/merged --global-file data/merged/global_data.csv --output-dir data/cleaned/2026-12-22_tree_mlp_01 --as-of 2026-12-22
 ```
 
 查看上一個指令的結束碼（緊接執行）：
@@ -52,37 +52,37 @@ echo %ERRORLEVEL%
 
 0 通常表示程式成功結束；仍應查看 audit 與異常記錄。若清理指令報錯，不要繼續預測。
 
-**v3 直接讀 `data/merged/`，自行執行其內建清理。** 上述 `clean_data.py` 的產物是另外的資料品質稽核，不是下列 v3 指令直接讀入的特徵檔，兩者的細節也不能當作完全相同。
+預測程式讀取 `data/merged/`，執行內建的有效價格與資料日期檢查。`clean_data.py` 的輸出供資料品質稽核使用；預測指令的 `--merged-dir` 仍指向 `data/merged/`。
 
-## 5. 產生 v3 每日預測
+## 5. 產生樹排序＋MLP 每日預測
 
-以下以「資料截至 11/16、預測 11/17」為例：
+以下以「資料截至 12/11、預測 12/14」為例：
 
 ```cmd
-.\.venv\Scripts\python.exe experiments/exposure_compare_20261115_v3/daily_v3.py forecast --merged-dir data/merged --as-of 2026-11-16 --template templates/phase2/2026-11-17.csv --config experiments/exposure_compare_20261115_v3/results_run03/config_bounded.json --output-dir submissions/phase2/2026-11-17/v3_02
+.venv\Scripts\python.exe experiments\up_count_workflows\forecast.py --merged-dir data/merged --as-of 2026-12-22 --date 2026-12-23 --template templates/phase2/2026-12-23.csv --output-dir submissions/phase2/2026-12-23/tree_mlp_01
 ```
 
-提交檔：`submissions\phase2\2026-11-17\v3_02\submission.csv`。
-同目錄還有 `model.json`、`audit.json`、`prediction_details.csv`。
+提交檔：`submissions\phase2\2026-12-14\tree_mlp_01\submission.csv`。
+同目錄另有 `audit.json` 與 `prediction_details.csv`。
 
 每次執行需檢查並更新：
 
 1. `--as-of`：最後已完成交易日，不能填尚未完成的目標日。
-2. `--template`：目標日官方範本，日期必須晚於 as-of。
-3. `--output-dir`：新目錄；同一天重跑可換成 `_03`，不覆寫前次結果。
+2. `--date` 與 `--template`：目標交易日與官方範本的 CSV 表頭日期須一致，且晚於 as-of。
+3. `--output-dir`：新目錄；同一天重跑可將 `tree_mlp_01` 改為 `tree_mlp_02`，不覆寫前次結果。
 4. 清理步驟的 `--as-of` 與新輸出目錄也一併更新。
 
 檢查剛產生的 audit 與提交檔：
 
 ```cmd
-type submissions\phase2\2026-11-17\v3_02\audit.json
+type submissions\phase2\2026-12-14\tree_mlp_01\audit.json
 ```
 
 ```cmd
-.\.venv\Scripts\python.exe -c "import csv; f=open('submissions/phase2/2026-11-17/v3_02/submission.csv',encoding='utf-8-sig'); r=list(csv.reader(f)); print('header:',r[0]); print('stocks:',len(r)-1); print('up:',sum(int(x[1]) for x in r[1:])); f.close()"
+.\.venv\Scripts\python.exe -c "import csv; f=open('submissions/phase2/2026-12-14/tree_mlp_01/submission.csv',encoding='utf-8-sig'); r=list(csv.reader(f)); print('header:',r[0]); print('stocks:',len(r)-1); print('up:',sum(int(x[1]) for x in r[1:])); f.close()"
 ```
 
-預期為正確目標日期、50 檔，且所有值為 0 或 1；實際 up 數量依模型而定，v3 bounded 為 10～40。網站上傳後另保存該次分數，不能用之後重訓的預測取代原提交紀錄。
+預期為正確目標日期、50 檔，且所有值為 0 或 1；MLP 預測上漲比例乘以 50 並四捨五入，得到 0～50 檔的 K；樹模型選出預測日內報酬最高的前 K 檔填 1。網站上傳後另保存該次分數，不能用之後重訓的預測取代原提交紀錄。
 
 ## 6. 常見 CMD／預測錯誤
 

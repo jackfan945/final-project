@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-18",
+  "cutoff": "2026-12-17",
+  "group": "C",
+  "k": 21,
+  "predicted_breadth": 0.4250312776803151,
+  "night_return": 0.03996366939146223,
+  "tree_night": true,
+  "mlp_night": false
+}
