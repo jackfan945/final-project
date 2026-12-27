@@ -62,7 +62,7 @@ def main():
         )
         order=sorted(zip(scores,[r[0] for r in target]),key=lambda r:(-r[0],r[1]))
         if day=='2026-11-27':
-            old_path=ROOT/'experiments/weighted_logistic_20261126/parallel_2026-11-27_with_tree/tree_rank_weighted_count.csv'
+            old_path=ROOT/'submissions/phase2/henry/parallel_2026-11-27_with_tree/tree_rank_weighted_count.csv'
             with old_path.open(encoding='utf-8-sig',newline='') as f:
                 previous={r['id'] for r in csv.DictReader(f) if r[day]=='1'}
             print('Top 10 overlap:',len(previous & {s for _,s in order[:10]}))

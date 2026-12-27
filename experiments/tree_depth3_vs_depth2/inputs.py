@@ -9,7 +9,7 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[2]
 
 def merge_inputs(update, destination, core):
-    audit_path = ROOT / 'experiments/weighted_logistic_20261126/parallel_2026-11-27_with_tree/audit.json'
+    audit_path = ROOT / 'submissions/phase2/henry/parallel_2026-11-27_with_tree/audit.json'
     hashes = json.loads(audit_path.read_text(encoding='utf-8-sig'))['merged_source_sha256']
     with ZipFile(ROOT / 'data/snapshots/downloaded-asof1126.zip') as snapshot:
         for name, expected_hash in hashes.items():

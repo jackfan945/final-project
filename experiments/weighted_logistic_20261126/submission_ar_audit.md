@@ -8,15 +8,15 @@
 |---|---|---|---:|---:|---|
 | P1 | 歷史 | [phase1_v3_rank_logistic_count.csv](phase1_submission_results/phase1_v3_rank_logistic_count.csv) | 0.000947 | 0.000947347330 | 是 |
 | P1 | 目前有效 | [phase1_tree_top25.csv](phase1_top25_submission_results/phase1_tree_top25.csv) | 0.001529 | 0.001529064433 | 是 |
-| 2026-11-27 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-11-27_with_tree/tree_rank_weighted_count.csv) | 0.003628 | 0.003628059313 | 是 |
-| 2026-11-30 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-11-30_with_tree/tree_rank_weighted_count.csv) | -0.001942 | -0.001942130957 | 是 |
-| 2026-12-01 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-12-01_with_tree/tree_rank_weighted_count.csv) | 0.000385 | 0.000384881203 | 是 |
-| 2026-12-02 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-12-02_with_tree/tree_rank_weighted_count.csv) | 0.013941 | 0.013941425089 | 是 |
-| 2026-12-03 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-12-03_with_tree/tree_rank_weighted_count.csv) | -0.016270 | -0.016269965372 | 是 |
-| 2026-12-07 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-12-07_with_tree/tree_rank_weighted_count.csv) | -0.010267 | -0.010267416005 | 是 |
-| 2026-12-08 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-12-08_with_tree/tree_rank_weighted_count.csv) | -0.015330 | -0.015330194896 | 是 |
-| 2026-12-09 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-12-09_with_tree/tree_rank_weighted_count.csv) | -0.001894 | -0.001894486159 | 是 |
-| 2026-12-10 | 目前有效 | [tree_rank_weighted_count.csv](parallel_2026-12-10_with_tree/tree_rank_weighted_count.csv) | 0.005288 | 0.005288396973 | 是 |
+| 2026-11-27 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-11-27_with_tree/tree_rank_weighted_count.csv) | 0.003628 | 0.003628059313 | 是 |
+| 2026-11-30 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-11-30_with_tree/tree_rank_weighted_count.csv) | -0.001942 | -0.001942130957 | 是 |
+| 2026-12-01 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-12-01_with_tree/tree_rank_weighted_count.csv) | 0.000385 | 0.000384881203 | 是 |
+| 2026-12-02 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-12-02_with_tree/tree_rank_weighted_count.csv) | 0.013941 | 0.013941425089 | 是 |
+| 2026-12-03 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-12-03_with_tree/tree_rank_weighted_count.csv) | -0.016270 | -0.016269965372 | 是 |
+| 2026-12-07 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-12-07_with_tree/tree_rank_weighted_count.csv) | -0.010267 | -0.010267416005 | 是 |
+| 2026-12-08 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-12-08_with_tree/tree_rank_weighted_count.csv) | -0.015330 | -0.015330194896 | 是 |
+| 2026-12-09 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-12-09_with_tree/tree_rank_weighted_count.csv) | -0.001894 | -0.001894486159 | 是 |
+| 2026-12-10 | 目前有效 | [tree_rank_weighted_count.csv](../../submissions/phase2/henry/parallel_2026-12-10_with_tree/tree_rank_weighted_count.csv) | 0.005288 | 0.005288396973 | 是 |
 | 2026-12-14 | 歷史 | [submission_2026-12-14_mlp_free_depth2.csv](submission_2026-12-14_mlp_free_depth2.csv) | -0.001799 | -0.001799346442 | 是 |
 
 12/4 為系統強制繳交，12/11 為組員上傳。12/14 林祐亨版本已被取代，隊伍有效版本為組員的 submission.csv，平台 AR 為 −0.008867。

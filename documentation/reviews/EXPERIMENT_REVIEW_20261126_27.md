@@ -27,8 +27,8 @@
 ## 提交檔
 
 - [Phase 1 淺層樹排序＋固定 25 檔](../../experiments/weighted_logistic_20261126/phase1_top25_submission_results/phase1_tree_top25.csv)。50 檔 × 84 天，表頭和股票順序與範本一致，每天恰好 25 個 1。直接以檔案重算的本地平均分數為 +0.001529064。
-- [Phase 2 11/27 淺層樹排序＋加權 Logistic 檔數](../../experiments/weighted_logistic_20261126/parallel_2026-11-27_with_tree/tree_rank_weighted_count.csv)。截至 11/26 的資料，共 50 檔，10 檔猜漲。檔案沿用既有範本股票順序，當日官方範本仍須核對。
-- [11/27 並行預測及資料稽核](../../experiments/weighted_logistic_20261126/parallel_2026-11-27_with_tree)。保存五版盤前預測及輸入雜湊。原 v3 與樹混合版有 18 檔方向不同。
+- [Phase 2 11/27 淺層樹排序＋加權 Logistic 檔數](../../submissions/phase2/henry/parallel_2026-11-27_with_tree/tree_rank_weighted_count.csv)。截至 11/26 的資料，共 50 檔，10 檔猜漲。檔案沿用既有範本股票順序，當日官方範本仍須核對。
+- [11/27 並行預測及資料稽核](../../submissions/phase2/henry/parallel_2026-11-27_with_tree)。保存五版盤前預測及輸入雜湊。原 v3 與樹混合版有 18 檔方向不同。
 
 正式 Phase 2 排名累加已計分競賽日的每日分數。上述九天結果短且已用於比較候選，仍需保存新日期的盤前預測來驗證。產業特徵尚缺可核對日期及可用性的歷史資料，因此目前沒有 SOX 產業交互特徵的回測分數。
 
