@@ -1,0 +1,38 @@
+{
+  "selected": "A1",
+  "nominees": [
+    "D3",
+    "D2x1.50"
+  ],
+  "criteria": [
+    "competition",
+    "recent16",
+    "beat5>=0.60",
+    "drop1"
+  ],
+  "passed": {
+    "D3": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "D2x1.50": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "exploratory": "C1",
+  "seeds": [
+    "17",
+    "42",
+    "87",
+    "123",
+    "2026"
+  ],
+  "history": 20,
+  "temperature": 0.005,
+  "cap": 0.4
+}

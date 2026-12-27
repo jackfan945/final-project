@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-11",
+  "verified_hashes": 101,
+  "training_rows": 167942,
+  "stored_rows": 167942,
+  "recomputed_k": 18,
+  "stored_k": 17,
+  "same_rank_positions": 50,
+  "top_k_overlap": 17,
+  "max_score_difference": 9.107298248878237e-18
+}
